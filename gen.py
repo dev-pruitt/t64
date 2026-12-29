@@ -208,8 +208,8 @@ def page(title, description, body, root, canonical, extra_head="", body_class=""
 
 # ---------------------------------------------------------------- blocks
 
-def render_prose(rec, skip_title=True):
-    blocks = body_blocks(rec)
+def render_prose(rec, skip_title=True, blocks=None):
+    blocks = list(blocks) if blocks is not None else body_blocks(rec)
     title = (next((h for h in rec["headings"] if h), "") or "").strip().upper()
     parts = []
     for i, b in enumerate(blocks):
@@ -368,12 +368,16 @@ def build_standard(rec):
 
     if path == "/about-me":
         first = next((h for h in rec["headings"] if h and "build systems" in h), "I build systems that keep real people working—under pressure, at scale, with")
+        tail = next((h for h in rec["headings"] if h and h.strip().lower() == "zero fluff."), "")
+        headline = (first.rstrip() + " " + tail.strip()).strip()
+        # the export repeats this headline as the first prose blob plus a giant "ABOUT ME" label — drop both
+        drop = ("ABOUT ME", "ZERO FLUFF.", "LETS CHAT")
+        blocks = [b for b in body_blocks(rec) if b["text"].strip().upper() not in drop and not b["text"].strip().upper().startswith("ABOUT ME")]
         body = f"""{header(root)}
 <main>
-  <section class="page-hero page-hero-standard"><div><h1>{esc(first)}</h1></div></section>
-  <section class="about-lead"><p>{esc(first)}</p><strong>zero fluff.</strong></section>
+  <section class="page-hero page-hero-standard"><div><h1>{esc(headline)}</h1></div></section>
   <section class="content-layout about-content">
-    {render_prose(rec)}
+    {render_prose(rec, blocks=blocks)}
     {render_gallery(rec)}
   </section>
 </main>
@@ -407,6 +411,7 @@ def build_standard(rec):
         body = f"""{header(root)}
 <main>
   <section class="work-page">
+    <h1>Work Experience</h1>
     <section class="work-grid">{''.join(cards)}</section>
   </section>
 </main>

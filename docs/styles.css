@@ -9,3 +9,102 @@
 .hub-card h3 a:hover { color: var(--orange); }
 .hub-card > p:last-child { margin: 0; }
 @media (max-width: 760px) { .hub-grid { grid-template-columns: 1fr; } }
+
+/* ------------------------------------------------------------------ spacing refinements
+   Fluid guards for the 761–1180px band (fixed template widths from the export
+   overflowed there), plus the uneven home-project card heights and the
+   over-padded sections. Appended so the exported rules above stay intact. */
+
+/* --- footer: absolute columns only fit above ~1180px; go static below that */
+@media (max-width: 1180px) {
+  .site-footer { height: auto; min-height: 0; padding: 4rem 1rem 2rem; overflow: visible; }
+  .footer-divider { height: 60px; top: -60px; }
+  .footer-person, .footer-links, .footer-note { position: static; width: auto; text-align: left; margin: 0; }
+  .footer-person h2 { width: auto; height: auto; font-size: 2.2rem; line-height: 1.2; }
+  .footer-person p { margin-top: 1rem; }
+  .footer-links { margin-top: 1.75rem; font-size: 1rem; line-height: 1.6; }
+  .footer-links a { display: inline-block; margin-right: 1.25rem; }
+  .footer-note { margin-top: 1.75rem; width: 100%; max-width: 32rem; }
+}
+
+/* --- home hero: two fixed columns (385 + 732) -> fluid */
+@media (max-width: 1180px) and (min-width: 761px) {
+  .home-hero-grid { grid-template-columns: minmax(0, 385px) minmax(0, 1fr); column-gap: clamp(1rem, 3vw, 3rem); }
+  .home-copy { width: auto; min-width: 0; transform: none; }
+  .home-copy p { max-width: none; }
+  .home-hero-actions { width: 100%; justify-content: flex-start; }
+  .home-projects { height: auto; padding-bottom: 4rem; }
+  .home-projects .section-heading { height: auto; margin-bottom: 2rem; }
+  .home-projects .project-card-home:nth-child(n) { transform: none; }
+}
+
+/* --- booking page: 484 + 385 + 209 gap = 1078 -> fluid */
+@media (max-width: 1180px) and (min-width: 761px) {
+  .booking-page { padding: 7.5rem 1rem 6rem; min-height: 0; }
+  .booking-page-grid { grid-template-columns: minmax(0, 484px) minmax(0, 385px); column-gap: clamp(1.5rem, 5vw, 4rem); width: 100%; }
+  .booking-page-copy h1, .booking-page-copy p, .booking-page-copy p:last-child { width: auto; max-width: 100%; }
+  .booking-page-image { width: 100%; height: auto; max-width: 385px; justify-self: end; }
+  .booking-page-embed { width: 100%; }
+}
+
+/* --- work detail: 682 + 336 + 159 gap -> fluid, image may not exceed its column */
+@media (max-width: 1180px) and (min-width: 761px) {
+  .work-detail-content { grid-template-columns: minmax(0, 682px) minmax(0, 336px); column-gap: clamp(1.5rem, 5vw, 5rem); }
+  .work-detail-left h2 { width: auto; max-width: 100%; }
+  .work-detail-image { width: 100%; max-width: 100%; height: auto; }
+  .work-detail-right p { width: auto; }
+  .work-page { min-height: 0; padding: 8rem 1rem 5rem; }
+  .work-page .work-grid { width: 100%; }
+  .home-booking { height: auto; padding: 5rem 1rem 4rem; overflow: visible; }
+  .home-booking > h2, .home-booking > h3, .home-booking > .cal-inline-container, .home-booking > p { position: static; transform: none; width: 100%; }
+  .home-booking > h2 { margin-bottom: 1rem; }
+  .home-booking > h3 { margin: 0 0 2rem; }
+  .home-booking > .cal-inline-container { margin-top: 0; }
+  .home-booking > p { margin-top: 1.25rem; }
+}
+
+/* --- home projects: uniform cards (per-child absolute image heights removed) */
+.home-projects .project-card-home .project-image,
+.home-projects .project-card-home:nth-child(n) .project-image { height: auto; aspect-ratio: 16 / 10; background: var(--mist); }
+.home-projects .project-card-home .project-image img { object-fit: cover; width: 100%; height: 100%; }
+.home-projects .project-card-home .project-image-missing,
+.home-projects .project-card-home .project-image-missing img { height: auto; }
+.home-projects .project-card-home h3,
+.home-projects .project-card-home:nth-child(n) h3 { height: auto; margin-top: 16px; }
+.home-projects .project-card-home { padding-bottom: 0; }
+.home-projects .project-card-home:nth-child(n) { transform: none; }
+
+/* --- section paddings that left large dead space */
+.about-content .prose-body { padding-top: 0; }
+.about-content { padding-top: clamp(2.5rem, 5vw, 4.5rem); }
+.cert-page .image-gallery { margin-top: clamp(3rem, 6vw, 6rem); }
+.work-page { padding-top: clamp(6rem, 10vw, 9rem); }
+.work-page > h1 { color: var(--orange); margin: 0 0 clamp(2rem, 4vw, 3.5rem); font-size: clamp(2rem, 4.4vw, 2.6rem); line-height: 1.15; }
+.page-hero.page-hero-detail { padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+.detail-cta { padding-top: clamp(3rem, 6vw, 6rem); padding-bottom: clamp(3rem, 6vw, 6rem); }
+
+/* --- small phones: keep the footer note inside the viewport */
+@media (max-width: 480px) {
+  .footer-note { width: 100%; max-width: 100%; }
+  .hub-grid { grid-template-columns: 1fr; }
+}
+
+/* --- home project grid: fixed 4×249px columns overflow 761–1180px */
+@media (max-width: 1180px) and (min-width: 761px) {
+  .home-projects .project-grid-home { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 1.25rem; }
+}
+@media (max-width: 900px) and (min-width: 761px) {
+  .home-projects .project-grid-home { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* --- 320px phones: long unbroken words in the portfolio heading + card titles */
+@media (max-width: 480px) {
+  .portfolio-top h1, .project-card h3, .page-hero h1 { overflow-wrap: anywhere; }
+  .project-grid { min-width: 0; }
+}
+
+/* --- touch targets: footer inline contact links were 17px tall (< 24px minimum) */
+@media (hover: none), (pointer: coarse) {
+  .footer-person a, .footer-links a { padding-block: .25rem; }
+  .footer-links a { display: inline-block; }
+}
