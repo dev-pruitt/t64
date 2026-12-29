@@ -628,7 +628,8 @@ sm.append("</urlset>")
 write("sitemap.xml", "\n".join(sm))
 
 write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /resume-and-references/\n\nSitemap: {SITE_URL}/sitemap.xml\n")
-write("CNAME", "t64.org\n")
+# CNAME is enabled at DNS cutover (see README); keep it out until then so the github.io preview is reachable
+# write("CNAME", "t64.org\n")
 
 print(f"wrote {len(written)} files")
 for w in written[:60]:
