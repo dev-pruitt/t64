@@ -174,6 +174,12 @@ def booking_section(root, compact=False):
 
 def page(title, description, body, root, canonical, extra_head="", body_class=""):
     body = body.replace('"/assets/', f'"{root}assets/').replace("('/assets/", f"('{root}assets/")
+    glass = ""
+    if "glass-cta" in body or "home-hero-actions" in body:
+        glass = (
+            f'\n<link rel="stylesheet" href="{root}glass/glass.css" />'
+            f'\n<script type="module" src="{root}glass/glass.js"></script>'
+        )
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -191,7 +197,7 @@ def page(title, description, body, root, canonical, extra_head="", body_class=""
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml" />
 <link rel="stylesheet" href="{root}styles.css" />
-{extra_head}
+{extra_head}{glass}
 </head>
 <body{(' class="' + body_class + '"') if body_class else ''}>
 {body}
@@ -314,7 +320,7 @@ home_body = f"""{header('')}
         <p><strong>I don&apos;t do things halfway.</strong> When I take on a project — whether it&apos;s 22-location software migration, payment system integration, or scaling operations across multiple locations — I&apos;m all in. I care about the building, the planning, and the successful execution.</p>
         <p><strong>I work best with teams that are committed to the same goal.</strong> When everyone&apos;s focused and aligned, that&apos;s when the real work happens. No excuses, no settling for &quot;good enough.&quot; I approach every implementation with structure, strategic thinking, and a commitment to actually shipping results that matter.</p>
         <p><strong>I don&apos;t have a wall of certifications or diplomas.</strong> What I have is a track record: 22 locations migrated, 200+ people coordinated, systems that work. <strong class="hand-underline">That&apos;s my credential.</strong></p>
-        <div class="home-actions">
+        <div class="home-hero-actions">
           <a href="about-me/">About me</a>
           <a href="my-certificates-and-licenses/">Certificates</a>
           <a href="work-experience/">Experience</a>
@@ -502,7 +508,7 @@ def build_project_detail(rec):
     <section class="detail-cta">
       <p class="eyebrow">Need this kind of work?</p>
       <h2>Let&apos;s build what comes next.</h2>
-      <a class="button-primary" href="{root}#lets-chat">Book a conversation →</a>
+      <a class="glass-cta" href="{root}#lets-chat">Book a conversation →</a>
     </section>
   </div>
 </main>
@@ -558,7 +564,7 @@ write("resume-and-references/index.html", page(
       <p class="resume-gate-title">RESUME &amp; REFERENCES.</p>
       <h1>PRIVATE MATERIAL.</h1>
       <p>My full résumé and references are shared directly so the contact details stay private.</p>
-      <p><a class="button-primary" href="mailto:hello@devinpruitt.com?subject=R%C3%A9sum%C3%A9%20%26%20references%20request">Email me for access</a></p>
+      <p><a class="glass-cta" href="mailto:hello@devinpruitt.com?subject=R%C3%A9sum%C3%A9%20%26%20references%20request">Email me for access</a></p>
     </div>
   </section>
 </main>
@@ -574,7 +580,7 @@ write("404.html", page(
   <p class="eyebrow">404</p>
   <h1>That page moved.</h1>
   <p>The work is still here. Start from the project portfolio.</p>
-  <a class="button-primary" href="/project-portfolio/">View projects</a>
+  <a class="glass-cta" href="/project-portfolio/">View projects</a>
 </main>
 {footer('/')}""",
     "/", "/404.html"))

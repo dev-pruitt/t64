@@ -1,0 +1,66 @@
+@import "tailwindcss/theme.css";
+@import "tailwindcss/utilities.css";
+@import "@ui-sdk/core/web.css";
+
+/* No-JS fallback: the same orange pills the site shipped with, only until React mounts. */
+html:not(.glass-ready) .home-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.7rem;
+  width: min(732px, 100%);
+  margin-top: 47.25px;
+}
+html:not(.glass-ready) .home-hero-actions a,
+html:not(.glass-ready) a.glass-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 137px;
+  height: 56px;
+  padding: 0 1.25rem;
+  border-radius: 999px;
+  background: var(--orange);
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+html:not(.glass-ready) .home-hero-actions a:hover,
+html:not(.glass-ready) a.glass-cta:hover { background: var(--orange-dark); }
+
+/* The page's own layout for the action row (the glass buttons sit in it, size xl = 64px). */
+.home-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  width: min(732px, 100%);
+  margin-top: 47.25px;
+}
+@media (max-width: 760px) {
+  .home-hero-actions { justify-content: flex-start; }
+}
+.home-hero-actions .glass-host,
+.detail-cta .glass-host,
+.resume-gate .glass-host,
+.locked-page .glass-host { display: inline-flex; }
+
+/* The site's own label treatment for its pills, kept on the glass hosts:
+   the detail/resume/404 CTA (.button-primary as it was) and the home hero row. */
+.glass-host > a {
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+.home-hero-actions .glass-host > a {
+  letter-spacing: 0;
+  font-size: 0.92rem;
+  min-width: 137px;
+}
+@media (max-width: 760px) {
+  .home-hero-actions .glass-host { flex: calc(50% - 0.75rem); }
+  .home-hero-actions .glass-host > a { width: 100%; min-width: 0; }
+}

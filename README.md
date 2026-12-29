@@ -10,9 +10,22 @@ that live on subdomains (Stagelight, Back Seat, 3D printer, cam).
 ## Rebuild
 
 ```bash
-python3 gen.py
+python3 gen.py            # the static HTML (docs/)
+(cd glass && npm run build)   # the Liquid Glass bundle (docs/glass/)
 git add -A && git commit -m "…" && git push
 ```
+
+## Liquid Glass
+
+The CTA buttons (home hero row + every `a.glass-cta`: project detail, résumé gate, 404) are
+[Liquid Glass](https://liquidglass.onemorethink.dev) `GlassButton`s from the kit — `button`,
+`button-group` and `card` items installed via `shadcn@4.24.1`, files untouched in
+`glass/src/components/liquid-glass/`.
+
+- The compiler is `glass/` (Vite + React 19 + Tailwind v4, lib build → `docs/glass/glass.js` + `glass.css`).
+- `glass/src/main.tsx` swaps each `.glass-cta` / `.home-hero-actions a` for a `GlassButton asChild`.
+- No-JS / pre-mount: the same orange pills are styled in `glass.css` under `html:not(.glass-ready)`.
+- `docs/glass/` is built output — never edit by hand; change `glass/src/` and rebuild.
 
 ## Deploy
 
