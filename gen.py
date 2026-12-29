@@ -141,6 +141,7 @@ def footer(root):
         <a href="{root}project-portfolio/">Project Portfolio</a>
         <a href="{root}my-certificates-and-licenses/">Certificates</a>
         <a href="{root}work-experience/">Work Experience</a>
+        <a href="{root}projects/">Projects</a>
       </nav>
       <nav class="footer-links footer-links-secondary" aria-label="Secondary footer navigation">
         <a href="{root}resume-and-references/">Résumé &amp; References</a>
@@ -571,10 +572,44 @@ write("404.html", page(
 {footer('/')}""",
     "/", "/404.html"))
 
+
+
+# --- projects hub (subdomains)
+HUB = [
+    {"name": "Stagelight", "url": "https://www.stagelight.t64.org/", "tag": "Event screen",
+     "desc": "A free event countdown and waiting screen with music, for Zoom, Google Meet, Teams and more."},
+    {"name": "Back Seat", "url": "https://www.rideshare.t64.org/", "tag": "Rideshare",
+     "desc": "The passenger screen for rideshare drivers — music, watch, trip map and places along the way."},
+    {"name": "Devin's Printer", "url": "https://3dprint.t64.org/", "tag": "3D printing",
+     "desc": "Live status for the 3D printer — job progress, temps and camera."},
+    {"name": "Cam", "url": "https://cam.t64.org/", "tag": "Camera",
+     "desc": "Parking lot camera with motion and person detection recordings."},
+]
+
+
+def build_hub():
+    root = rel_root(1)
+    cards = []
+    for h in HUB:
+        cards.append(
+            f'<article class="hub-card"><p class="project-meta">{esc(h["tag"])}</p>'
+            f'<h3><a href="{h["url"]}">{esc(h["name"])} →</a></h3><p>{esc(h["desc"])}</p></article>'
+        )
+    body = f"""{header(root)}
+<main>
+  <section class="page-hero page-hero-standard"><div><h1>Projects</h1></div></section>
+  <section class="hub-grid">{''.join(cards)}</section>
+</main>
+{footer(root)}"""
+    write("projects/index.html", page("Projects | t64.org", "Projects built on t64.org — Stagelight, Back Seat, 3D printing and more.", body, root, "/projects/"))
+
+
+build_hub()
+
 # --- sitemap + robots + CNAME
 public_paths = ["/", "/about-me/", "/project-portfolio/", "/my-certificates-and-licenses/",
                 "/work-experience/", "/book-a-meeting-with-devin/", "/privacy-policy/",
-                "/professional-consulting-services-agreement/"]
+                "/professional-consulting-services-agreement/", "/projects/"]
 public_paths += [f"/{r['href']}" for r in project_pages] + [f"/{r['href']}" for r in work_pages]
 
 sm = ['<?xml version="1.0" encoding="UTF-8"?>',
