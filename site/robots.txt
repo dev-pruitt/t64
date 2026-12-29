@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /resume-and-references/
+
+Sitemap: https://t64.org/sitemap.xml

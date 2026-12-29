@@ -1,0 +1,462 @@
+[
+  {
+    "headings": [
+      "About me",
+      "I build systems that keep real people working—under pressure, at scale, with",
+      "zero fluff."
+    ],
+    "images": [
+      {
+        "alt": "Several touchscreen kiosks on a kitchen counter displaying the Dutchie cannabis dispensary login screen, with some screens showing error messages and others showing serial numbers.",
+        "src": "/assets/dutchie-online-menu-ipads-628013e254.jpg"
+      },
+      {
+        "alt": "A group of five cannabis dispensary staff members wearing matching bright pink T‑shirts pose together in a booth with a green branded backdrop at an event, creating a friendly, professional team photo",
+        "src": "/assets/devin-and-pvp-crew-at-roswell-state-fair-14673dbca1.webp"
+      },
+      {
+        "alt": "Four children sitting on a rock outdoors, smiling. One boy in a yellow shirt has his arm around a girl in a pink shirt, and another boy in a blue striped shirt is on the end. Text overlay says \"Hey Look It's Me!\" in colorful letters.",
+        "src": "/assets/devin-pruitt-as-a-kid-in-ruidoso-a86b7a8e3c.png"
+      },
+      {
+        "alt": "Two young men wearing glasses interact with a robotic device inside a room with beige walls and a window showing trees outside.",
+        "src": "/assets/nwa-3d-print-meeting-in-high-school-41fc332625.jpg"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://pecosvalleyproduction.com",
+        "text": "Pecos Valley Production"
+      },
+      {
+        "href": "https://pgtigers.org",
+        "text": "Prairie Grove Schools"
+      },
+      {
+        "href": "https://www.eastinitiative.org",
+        "text": "EAST Initiative"
+      },
+      {
+        "href": "https://brandingoutlet.com",
+        "text": "Branding Outlet"
+      },
+      {
+        "href": "/work-experience",
+        "text": "Work Experience page"
+      },
+      {
+        "href": "https://business.dutchie.com/post/pecos-valley-production-leading-the-cannabis-revolution-in-new-mexico",
+        "text": "I helped migrate 20 locations onto an integrated POS"
+      },
+      {
+        "href": "/work-experience",
+        "text": "Work Experience"
+      },
+      {
+        "href": "/project-portfolio",
+        "text": "Projects."
+      },
+      {
+        "href": "https://www.devinpruitt.com/#lets-chat",
+        "text": "Lets Chat"
+      }
+    ],
+    "text": "ABOUT ME\nI BUILD SYSTEMS THAT KEEP REAL PEOPLE WORKING—UNDER PRESSURE, AT SCALE, WITH \nZERO FLUFF.\nWHO I AM\n\nI build and run technology infrastructures for real businesses, not slide decks. As Marketing Director at Pecos Valley Production—and former E‑commerce & Implementation lead—I handle POS migrations, payment stacks, and keeping 20+ locations online with zero downtime.\n\nMy job is simple: map the system, align the teams, ship the rollout, and stay long enough to see the numbers move—traffic, sales, check‑in times, staff confidence.\n\nWHERE IT STARTED\n\nIt started in Prairie Grove Schools with the EAST Initiative, where I trained as a Systems Administrator while still a student. I installed software, monitored networks, fixed what broke, and learned that \"it works\" is meaningless if it fails when 30 people log in at once.\n\nAt the same time, I was working through my own mental‑health and school challenges, which forced me to build structure, coping systems, and resilience early instead of opting out.\n\nLEARNING TO KEEP MACHINES RUNNING\n\nFrom there I moved into small business operations. At Branding Outlet, embroidery machines taught me precision, preventative maintenance, and how tiny errors compound at production scale.\n\nAt DexTech Solutions, computer repair became a live lab for diagnostics, customer communication, and staying calm when someone's only workstation dies right before a deadline.\n\nSee more about these roles on my Work Experience page.\n\nWHAT I DO BEST\n\nShip complex rollouts without theatrical presentations—real plans, real timelines, real accountability.\n\nDesign systems for uptime and human workflows, not theoretical peak performance.\n\nTrain teams to act under pressure so deployments don’t become crises.\n\nStay through the boring, critical days after launch until metrics prove the work.\n\nHOW I WORK\n\nDirect: I say what’s happening and what needs to change. No sugarcoating.\n\nCommitted: I own the end‑to‑end outcome, not just the checklist.\n\nStrategic: Every technical decision ties back to business metrics.\n\nHands‑on: I get into the configuration, the vendor calls, and the training sessions.\n\nIf you need systems that actually keep people working—under pressure, at scale, and with zero fluff—that’s what I build.\n\nSTEPPING INTO CANNABIS OPERATIONS\n\nI entered cannabis as a Product Specialist and moved through assistant management, education, and finally enterprise‑level e‑commerce and IT implementation before stepping into marketing leadership.\n\nAlong the way I helped migrate 20 locations onto an integrated POS, implemented advanced payments across the footprint, trained 200+ staff, and drove measurable gains in organic traffic, online sales, and check‑in efficiency.\n\nWHAT I CARE ABOUT\n\nThe through line is simple: systems that actually work under pressure with real people using them. I care about frontline staff having tools that don't fight them, leaders seeing what's really happening, and customers experiencing something that \"just works.\"\n\nI optimize for uptime, throughput, adoption, and clarity—because that's what keeps teams moving and businesses alive.\n\nIf you want to see what that looks like in practice, start with my Work Experience overview, then dive into the individual Projects.\n\nQuestions? Book a consultation or get in touch.\n\nLETS CHAT",
+    "title": "About Me — Devin Pruitt",
+    "url": "https://devinpruitt.com/about-me"
+  },
+  {
+    "headings": [
+      "PROJECT PORTFOLIO.",
+      "From Cash-Only to Click-and-PIN: Launching Debit Payments in a Pandemic",
+      "ELIMINATING MANUAL MENU SYNCING: DIRECT MARKETPLACE INTEGRATION AT SCALE",
+      "SCALING CUSTOMER SERVICE: BUILDING A CALL CENTER FOR HIGH-VOLUME INQUIRIES",
+      "Navigating Vendor Disruption: Seamless Migration Without Losing Marketplace Reach",
+      "FROM CHAOS TO COHESION - moving 20 LOCATIONS UNDER A SINGLE PLATFORM",
+      "TAILORED MUSIC STRATEGY FOR MULTI-LOCATION CANNABIS RETAIL",
+      "Deploying Real-Time Digital Menus Across In-Store Screens",
+      "MULTILINGUAL NATIVE E-COMMERCE STRATEGY",
+      "Dutchie Hub Deployment"
+    ],
+    "images": [
+      {
+        "alt": "From Cash-Only to Click-and-PIN: Launching Debit Payments in a Pandemic",
+        "src": "/assets/paybotic-debit-pecos-covid-57ed8492b1.png"
+      },
+      {
+        "alt": "ELIMINATING MANUAL MENU SYNCING: DIRECT MARKETPLACE INTEGRATION AT SCALE",
+        "src": "/assets/weed-maps-deployment-pecos-08034f908d.png"
+      },
+      {
+        "alt": "SCALING CUSTOMER SERVICE: BUILDING A CALL CENTER FOR HIGH-VOLUME INQUIRIES",
+        "src": "/assets/call-center-project-pecos-173f588a5c.png"
+      },
+      {
+        "alt": "Navigating Vendor Disruption: Seamless Migration Without Losing Marketplace Reach",
+        "src": "/assets/leafly-deployment-pecos-e49ffff2fb.png"
+      },
+      {
+        "alt": "FROM CHAOS TO COHESION - moving 20 LOCATIONS UNDER A SINGLE PLATFORM",
+        "src": "/assets/dutchie-pos-elo-load-up-screen-first-time-f24cb543f5.jpg"
+      },
+      {
+        "alt": "TAILORED MUSIC STRATEGY FOR MULTI-LOCATION CANNABIS RETAIL",
+        "src": "/assets/music-project-pecos.jpg"
+      },
+      {
+        "alt": "Deploying Real-Time Digital Menus Across In-Store Screens",
+        "src": "/assets/pecos-valley-fash-sale-graphic-2283b09ad4.png"
+      },
+      {
+        "alt": "MULTILINGUAL NATIVE E-COMMERCE STRATEGY",
+        "src": "/assets/pecos-valley-menu-update-2025-708be571d8.png"
+      },
+      {
+        "alt": "Dutchie Hub Deployment",
+        "src": "/assets/dairy-to-dank-dutchie-hub-setup-0b6de5f220.png"
+      }
+    ],
+    "links": [
+      {
+        "href": "/project-portfolio/from-cash-only-to-click-and-pin-launching-debit-payments-in-a-pandemic-89jys",
+        "text": ""
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/from-cash-only-to-click-and-pin-launching-debit-payments-in-a-pandemic-89jys",
+        "text": "From Cash-Only to Click-and-PIN: Launching Debit Payments in a Pandemic"
+      },
+      {
+        "href": "/project-portfolio/from-cash-only-to-click-and-pin-launching-debit-payments-in-a-pandemic-89jys",
+        "text": "Read More"
+      },
+      {
+        "href": "/project-portfolio/eliminating-manual-menu-syncing-direct-marketplace-integration-at-scale-hkdah",
+        "text": ""
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/eliminating-manual-menu-syncing-direct-marketplace-integration-at-scale-hkdah",
+        "text": "ELIMINATING MANUAL MENU SYNCING: DIRECT MARKETPLACE INTEGRATION AT SCALE"
+      },
+      {
+        "href": "/project-portfolio/eliminating-manual-menu-syncing-direct-marketplace-integration-at-scale-hkdah",
+        "text": "Read More"
+      },
+      {
+        "href": "/project-portfolio/scaling-customer-service-building-a-call-center-for-high-volume-inquiries-6zwzw",
+        "text": ""
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/scaling-customer-service-building-a-call-center-for-high-volume-inquiries-6zwzw",
+        "text": "SCALING CUSTOMER SERVICE: BUILDING A CALL CENTER FOR HIGH-VOLUME INQUIRIES"
+      },
+      {
+        "href": "/project-portfolio/scaling-customer-service-building-a-call-center-for-high-volume-inquiries-6zwzw",
+        "text": "Read More"
+      },
+      {
+        "href": "/project-portfolio/navigating-vendor-disruption-seamless-migration-without-losing-marketplace-reach-423gc",
+        "text": ""
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/navigating-vendor-disruption-seamless-migration-without-losing-marketplace-reach-423gc",
+        "text": "Navigating Vendor Disruption: Seamless Migration Without Losing Marketplace Reach"
+      },
+      {
+        "href": "/project-portfolio/navigating-vendor-disruption-seamless-migration-without-losing-marketplace-reach-423gc",
+        "text": "Read More"
+      },
+      {
+        "href": "/project-portfolio/from-chaos-to-cohesion-consolidating-20-locations-under-a-single-platform-m67b2",
+        "text": ""
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/from-chaos-to-cohesion-consolidating-20-locations-under-a-single-platform-m67b2",
+        "text": "FROM CHAOS TO COHESION - moving 20 LOCATIONS UNDER A SINGLE PLATFORM"
+      },
+      {
+        "href": "/project-portfolio/from-chaos-to-cohesion-consolidating-20-locations-under-a-single-platform-m67b2",
+        "text": "Read More"
+      },
+      {
+        "href": "/project-portfolio/tailored-music-strategy-for-multi-location-cannabis-retail-exn24-wljtx",
+        "text": ""
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/tailored-music-strategy-for-multi-location-cannabis-retail-exn24-wljtx",
+        "text": "TAILORED MUSIC STRATEGY FOR MULTI-LOCATION CANNABIS RETAIL"
+      },
+      {
+        "href": "/project-portfolio/tailored-music-strategy-for-multi-location-cannabis-retail-exn24-wljtx",
+        "text": "Read More"
+      },
+      {
+        "href": "/project-portfolio/deploying-real-time-digital-menus-across-in-store-screens-6nftm",
+        "text": ""
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/deploying-real-time-digital-menus-across-in-store-screens-6nftm",
+        "text": "Deploying Real-Time Digital Menus Across In-Store Screens"
+      },
+      {
+        "href": "/project-portfolio/deploying-real-time-digital-menus-across-in-store-screens-6nftm",
+        "text": "Read More"
+      },
+      {
+        "href": "/project-portfolio/multilingual-native-e-commerce-strategy-2c94k",
+        "text": ""
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/multilingual-native-e-commerce-strategy-2c94k",
+        "text": "MULTILINGUAL NATIVE E-COMMERCE STRATEGY"
+      },
+      {
+        "href": "/project-portfolio/multilingual-native-e-commerce-strategy-2c94k",
+        "text": "Read More"
+      },
+      {
+        "href": "/project-portfolio/dutchie-hub-pay-by-bank-deployment-jxmez",
+        "text": ""
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio/dutchie-hub-pay-by-bank-deployment-jxmez",
+        "text": "Dutchie Hub Deployment"
+      },
+      {
+        "href": "/project-portfolio/dutchie-hub-pay-by-bank-deployment-jxmez",
+        "text": "Read More"
+      }
+    ],
+    "text": "PROJECT PORTFOLIO.\n\nEvery project here is a real problem solved. Real stakes. Real outcomes. Real lessons learned.\n\nThese aren't case studies about what could happen if you implement a system correctly. \n\nThey're documentation of what actually happened when strategy met execution, when teams committed to solving problems at scale, and when technology was deployed as a tool for operational excellence—not as an end in itself.\n\nProjects\n12/8/25\nFROM CASH-ONLY TO CLICK-AND-PIN: LAUNCHING DEBIT PAYMENTS IN A PANDEMIC\nRead More\nProjects\n12/8/25\nELIMINATING MANUAL MENU SYNCING: DIRECT MARKETPLACE INTEGRATION AT SCALE\nRead More\nProjects\n12/8/25\nSCALING CUSTOMER SERVICE: BUILDING A CALL CENTER FOR HIGH-VOLUME INQUIRIES\nRead More\nProjects\n12/8/25\nNAVIGATING VENDOR DISRUPTION: SEAMLESS MIGRATION WITHOUT LOSING MARKETPLACE REACH\nRead More\nProjects\n12/8/25\nFROM CHAOS TO COHESION - MOVING 20 LOCATIONS UNDER A SINGLE PLATFORM\nRead More\nProjects\n12/8/25\nTAILORED MUSIC STRATEGY FOR MULTI-LOCATION CANNABIS RETAIL\nRead More\nProjects\n12/8/25\nDEPLOYING REAL-TIME DIGITAL MENUS ACROSS IN-STORE SCREENS\nRead More\nProjects\n12/8/25\nMULTILINGUAL NATIVE E-COMMERCE STRATEGY\nRead More\nProjects\n12/8/25\nDUTCHIE HUB DEPLOYMENT\nRead More\nWHAT YOU'RE LOOKING AT\n\nEach project represents a specific challenge: fragmented payment systems that needed consolidation, e-commerce platforms that needed to compete on marketplaces, vendors that discontinued critical infrastructure in the middle of operations, retail locations that needed to scale without chaos. These were real problems affecting real revenue and real customer experience.\n\nThe approach in each case was the same: understand what's actually broken, design a solution that fits the business (not the other way around), execute with precision, and measure the difference. No theoretical frameworks. No buzzwords. Just practical problem-solving informed by understanding how retail actually works.\n\nWHY THESE PROJECTS MATTER\n\nImplementation at scale is where theory meets reality. It's easy to talk about \"digital transformation\" or \"operational efficiency.\" It's much harder to actually migrate 20 locations to a unified POS system without disrupting daily operations. It's harder to build multilingual e-commerce that ranks in search and drives real traffic. It's harder to navigate vendor discontinuations while maintaining marketplace visibility and customer trust.\n\nWhat separates successful implementations from failures isn't usually the technology—it's the thinking. It's understanding that every system decision cascades downstream. That staff training isn't an afterthought; it's infrastructure. That data accuracy compounds into either competitive advantage or operational drag depending on how you build it.\n\nTHE COMMON THREAD\n\nLook across these projects and you'll notice a pattern: they all solve problems that affect the entire organization. Payment consolidation doesn't just improve checkout speed—it improves financial reporting, reduces errors, and enables better decision-making. E-commerce optimization doesn't just increase online sales—it builds brand presence and customer loyalty. Marketplace integration doesn't just expand reach—it improves operational efficiency across the entire supply chain.\n\nThese aren't isolated wins. They're systemic improvements that compound.\n\nWHAT THIS MEANS FOR YOUR BUSINESS\n\nIf you're running multi-location retail, managing complex operations, or trying to scale without breaking, the problems documented here are probably familiar. The approaches, methodologies, and lessons learned are transferable. The thinking that drove these solutions—about systems, about scale, about the gap between theory and execution—applies whether you're in cannabis, hospitality, specialty retail, or any industry where consistency and growth need to happen simultaneously.",
+    "title": "Project Portfolio | Discover Innovative Projects Today — Devin Pruitt",
+    "url": "https://devinpruitt.com/project-portfolio"
+  },
+  {
+    "headings": [
+      "PROFESSIONAL DEVELOPMENT",
+      "The Future of Payment Technologies",
+      "Think Outside the Inbox | Email Marketing",
+      "From Likes to Leads: Interact with Customers Online",
+      "Attract and Engage Customers with Digital Marketing",
+      "Foundations of Digital Marketing and E‑Commerce"
+    ],
+    "images": [
+      {
+        "alt": "The Future of Payment Technologies",
+        "src": "/assets/coursera-b0ee086qfiat-1-8e78949e3a.png"
+      },
+      {
+        "alt": "Think Outside the Inbox | Email Marketing",
+        "src": "/assets/certificate-landing-page-b9q60rbygjf1-c3ced7c65c.jpg"
+      },
+      {
+        "alt": "From Likes to Leads: Interact with Customers Online",
+        "src": "/assets/certificate-landing-page-2mkps94psw0f-9fab401805.jpg"
+      },
+      {
+        "alt": "Attract and Engage Customers with Digital Marketing",
+        "src": "/assets/certificate-landing-page-2mkps94psw0f-9fab401805.jpg"
+      },
+      {
+        "alt": "Foundations of Digital Marketing and E‑Commerce",
+        "src": "/assets/certificate-landing-page-4gbfdt89dvc6-88b9e03ec4.jpg"
+      }
+    ],
+    "links": [
+      {
+        "href": "/my-certificates-and-licenses/the-future-of-payment-technologies-ljema",
+        "text": "The Future of Payment Technologies"
+      },
+      {
+        "href": "/my-certificates-and-licenses/think-outside-the-inbox-email-marketing-6aps8",
+        "text": "Think Outside the Inbox | Email Marketing"
+      },
+      {
+        "href": "/my-certificates-and-licenses/from-likes-to-leads-interact-with-customers-online-deeyr",
+        "text": "From Likes to Leads: Interact with Customers Online"
+      },
+      {
+        "href": "/my-certificates-and-licenses/attract-and-engage-customers-with-digital-marketing-ay53j",
+        "text": "Attract and Engage Customers with Digital Marketing"
+      },
+      {
+        "href": "/my-certificates-and-licenses/foundations-of-digital-marketing-and-ecommerce-aakyp",
+        "text": "Foundations of Digital Marketing and E‑Commerce"
+      }
+    ],
+    "text": "PROFESSIONAL DEVELOPMENT\n\nI don't believe in standing still. The industries I work in move fast—technology evolves, best practices shift, and what worked last year might be obsolete tomorrow. Continuous learning isn't optional for me; it's foundational.\n\nThese certifications reflect my commitment to mastery in the areas that matter most: payment systems architecture, digital strategy, marketing execution, and operational excellence. Each one came from deep work—not certificate collecting, but building genuine expertise that directly informs how I approach projects.\n\nWhat matters isn't the credential. It's what you can actually do with it.\n\nTHE FUTURE OF PAYMENT TECHNOLOGIES\nTHINK OUTSIDE THE INBOX | EMAIL MARKETING\nFROM LIKES TO LEADS: INTERACT WITH CUSTOMERS ONLINE\nATTRACT AND ENGAGE CUSTOMERS WITH DIGITAL MARKETING\nFOUNDATIONS OF DIGITAL MARKETING AND E‑COMMERCE\n\nWhy This Matters\n\nIn cannabis retail and regulated industries broadly, you can't fake competence. Systems need to work. Compliance needs to be airtight. Operations need to scale without breaking. That requires people who actually understand the underlying principles—not just the surface-level tactics.\n\nEvery certification here represents time spent mastering a discipline that compounds into real value. Payment technologies aren't abstract—they directly impact customer experience, operational efficiency, and revenue. Digital marketing isn't just posting content—it's understanding customer psychology, data, and the mechanics of how people actually discover and buy products. Task prioritization isn't a soft skill; it's the difference between projects that ship on time and teams that burn out.\n\nThe Work Informs the Learning, and the Learning Informs the Work\n\nI don't take courses in isolation. I take them because I'm actively working in those spaces, and I want to deepen my understanding of what's possible. The payment technologies certification came as I was architecting multi-platform payment systems. The digital marketing courses came while I was building e-commerce strategy and marketplace integrations. The Google certifications came as I was leading organic traffic growth and customer acquisition initiatives.\n\nThis approach means the credentials matter less than what I can actually execute. What matters is that I can walk into a problem, recognize what's really happening beneath the surface, and build solutions that stick.\n\nWhat You Should Expect\n\nWhen I work on your projects, you're getting someone who's invested in staying current, who builds systems with rigor, and who doesn't settle for solutions that work today but break tomorrow. The certifications are proof of that commitment—but the real proof is in the work.",
+    "title": "Industry Domination: Measurable Results That Deliver — Devin Pruitt",
+    "url": "https://devinpruitt.com/my-certificates-and-licenses"
+  },
+  {
+    "headings": [
+      "Systems Administrator | The EAST Initiative | Non-profit, Arkansas Public Schools",
+      "MACHINE TECHNICIAN | BRANDING OUTLET",
+      "PECOS VALLEY PRODUCTION | 5 YEARS IN THE MAKING"
+    ],
+    "images": [
+      {
+        "alt": "Systems Administrator | The EAST Initiative | Non-profit, Arkansas Public Schools",
+        "src": "/assets/east-tech-view-devin-0bb5a654ae.jpg"
+      },
+      {
+        "alt": "MACHINE TECHNICIAN | BRANDING OUTLET",
+        "src": "/assets/branding-outlet-ruidoso-f259c677d1.jpg"
+      },
+      {
+        "alt": "PECOS VALLEY PRODUCTION | 5 YEARS IN THE MAKING",
+        "src": "/assets/pecos-valley-logo-and-flower-c2e2c1bf8b.png"
+      }
+    ],
+    "links": [
+      {
+        "href": "/work-experience/systems-administrator-the-east-initiative-dnr5w",
+        "text": "Systems Administrator | The EAST Initiative | Non-profit, Arkansas Public Schools"
+      },
+      {
+        "href": "/work-experience/machine-technician-branding-outlet-ruidoso-6mt67",
+        "text": "MACHINE TECHNICIAN | BRANDING OUTLET"
+      },
+      {
+        "href": "/work-experience/pecos-valley-production-awmdg",
+        "text": "PECOS VALLEY PRODUCTION | 5 YEARS IN THE MAKING"
+      }
+    ],
+    "text": "SYSTEMS ADMINISTRATOR | THE EAST INITIATIVE | NON-PROFIT, ARKANSAS PUBLIC SCHOOLS\nMACHINE TECHNICIAN | BRANDING OUTLET\nPECOS VALLEY PRODUCTION | 5 YEARS IN THE MAKING",
+    "title": "Work Experience — Devin Pruitt",
+    "url": "https://devinpruitt.com/work-experience"
+  },
+  {
+    "headings": [],
+    "images": [],
+    "links": [],
+    "text": "",
+    "title": "Devin Pruitt — Secure",
+    "url": "https://devinpruitt.com/resume-and-references"
+  },
+  {
+    "headings": [
+      "Ready to Get started?"
+    ],
+    "images": [
+      {
+        "alt": "A person with short brown hair, sitting cross-legged on a rocky surface, holding a Starbucks coffee cup, overlooking a hilly landscape with trees and buildings under a partly cloudy sky during sunset or late afternoon.",
+        "src": "/assets/devin-on-a-mountin-ruidoso-e3815209ad.jpg"
+      }
+    ],
+    "links": [],
+    "text": "READY TO GET STARTED?\n\nYou won’t be disappointed in this conversation — whether it’s ideas we bring to the table or potential project opportunities, I’m all ears.\n\nSchedule a session and get honest feedback that moves the needle. You want results. I help deliver them.\n\nSchedule a 30-minute consultation with Devin Pruitt. Discuss POS migrations, implementation strategy, and operations. Available for cannabis retail tech and more.",
+    "title": "Appointments | Book Your Appointment Today — Devin Pruitt",
+    "url": "https://devinpruitt.com/book-a-meeting-with-devin"
+  },
+  {
+    "headings": [
+      "Privacy policy."
+    ],
+    "images": [],
+    "links": [
+      {
+        "href": "mailto:hello@devinpruitt.com",
+        "text": "hello@devinpruitt.com"
+      },
+      {
+        "href": "mailto:hello@devinpruitt.com",
+        "text": "hello@devinpruitt.com"
+      }
+    ],
+    "text": "PRIVACY POLICY.\n\nUpdated: August 30, 2026\n\n1. INTRODUCTION\n\nDevin Pruitt (\"we,\" \"us,\" \"our,\" or \"Company\") operates the website devinpruitt.com. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website and use our services.\n\nRead this policy carefully. If you do not agree with our policies and practices, do not use our website or services.\n\n2. INFORMATION WE COLLECT\n2.1 INFORMATION YOU PROVIDE DIRECTLY\n\nWe collect information you give us when you interact with the site or our services, including:\n\nEmail and Direct Inquiries:\n\nName\n\nEmail address\n\nPhone number\n\nMessage/inquiry details\n\nConsultation Booking (Cal.com):\n\nName\n\nEmail address\n\nPhone number\n\nMeeting preferences\n\nAny additional information you provide during booking\n\nEmail Communications:\n\nEmail address\n\nContent of your messages\n\nProject Engagements:\n\nBusiness information relevant to your project\n\nTechnical system details\n\nContact information\n\nAny documentation you share\n\n2.2 AUTOMATICALLY COLLECTED INFORMATION\n\nWe automatically collect data when you visit and interact with our site:\n\nWebsite Usage Data:\n\nIP address\n\nBrowser type and version\n\nOperating system\n\nPages visited and time spent on pages\n\nReferring website\n\nLinks clicked\n\nCookies and Tracking:\n\nSession cookies (temporary)\n\nSite delivery and security data via Cloudflare\n\nBooking platform data via Cal.com\n\n3. HOW WE USE YOUR INFORMATION\n\nWe use the information we collect for clear, practical purposes:\n\nTo respond to inquiries and provide services or consultations.\n\nTo schedule, manage, and confirm bookings and appointments.\n\nTo perform and manage project engagements and deliverables.\n\nTo communicate updates, administrative messages, and service-related information.\n\nTo analyze site usage, improve user experience, and enhance our products and services.\n\nTo detect, prevent, and address technical issues, security incidents, and abuse.\n\nWe do not sell your personal information.\n\n4. SHARING AND DISCLOSURE\n\nWe share information only where necessary and appropriate:\n\nService Providers: We disclose information to third-party service providers who perform services for us (e.g., Cloudflare for website delivery and security, Cal.com for bookings, email delivery services). Those providers are contractually limited to use data only for the purposes we authorize.\n\nLegal and Safety: We may disclose information when required by law, to respond to legal process, protect our rights or safety, or to prevent fraud or abuse.\n\nBusiness Transfers: If we merge, sell, or transfer all or part of the business, customer information may be transferred as part of that transaction. If such a transfer occurs, we will require the acquiring party to respect the terms of this Privacy Policy.\n\nWe will not share your personal information for marketing by third parties without your consent.\n\n5. COOKIES AND TRACKING TECHNOLOGIES\n\nWe use cookies and similar technologies to operate the site and improve your experience. Types and purposes:\n\nSession Cookies: Temporary cookies to maintain session state and basic site functionality.\n\nAnalytics: Aggregated usage data collected through Cloudflare and any enabled analytics tools to measure and improve site performance.\n\nBooking Data: Cal.com collects scheduling-related data necessary to book and manage appointments.\n\nYou can control cookies through your browser settings. Blocking cookies may affect functionality.\n\n6. DATA SECURITY\n\nWe implement administrative, technical, and physical safeguards designed to protect personal information against unauthorized access, use, modification, and disclosure. No security system is impenetrable; we cannot guarantee absolute security. If a security breach affects your personal information, we will notify you as required by law.\n\n7. DATA RETENTION\n\nWe retain personal information only as long as necessary to fulfill the purposes described in this policy, comply with legal obligations, resolve disputes, and enforce agreements. Retention periods vary by data type and purpose; we periodically delete or anonymize data that is no longer needed.\n\n8. YOUR RIGHTS AND CHOICES\n\nDepending on where you live and applicable law, you may have rights regarding your personal information, including:\n\nAccess: Request a copy of personal information we hold about you.\n\nCorrection: Request correction of inaccurate or incomplete information.\n\nDeletion: Request deletion of your personal information, subject to legal and contractual exceptions.\n\nRestriction/Objection: Request restriction of processing or object to certain processing activities.\n\nPortability: Request a machine-readable copy of certain personal information.\n\nTo exercise these rights, contact us using the contact details below. We will respond in accordance with applicable law.\n\n9. CHILDREN'S PRIVACY\n\nOur website and services are not intended for individuals under 18 years of age. We do not knowingly collect personal information from children. If we become aware that we have collected information from a child, we will promptly delete it.\n\n10. INTERNATIONAL USERS\n\nThis website is operated in the United States. If you are accessing it from outside the U.S., be aware that your information will be transferred to, stored in, and processed in the United States. By using this website, you consent to this transfer.\n\n11. CALIFORNIA PRIVACY RIGHTS\n\nIf you are a California resident, you have the right to:\n\nKnow what personal information is collected, used, and shared\n\nDelete personal information (with certain exceptions)\n\nOpt out of the selling or sharing of personal information (we do not engage in these practices)\n\nTo exercise these rights, contact us at: hello@devinpruitt.com\n\n12. CHANGES TO THIS POLICY\n\nWe may update this Privacy Policy from time to time. When we do, we will notify you by updating the \"Last Updated\" date at the top of this policy. Your continued use of the website constitutes acceptance of the updated Privacy Policy.\n\n13. CONTACT US\n\nIf you have questions about this Privacy Policy, concerns about our privacy practices, or wish to exercise your rights, contact:\n\nDevin Pruitt\nAlbuquerque, New Mexico\nEmail: hello@devinpruitt.com\nPhone: (575) 802-5082\n\n14. LEGAL BASIS FOR PROCESSING\n\nWe process your personal information on the following legal bases:\n\nConsent: When you provide information through direct inquiries or bookings, we rely on your consent to process that data.\n\nContract: When processing is necessary to fulfill services you’ve requested or to perform our contractual obligations.\n\nLegal Obligation: When disclosure or processing is required by law.\n\nLegitimate Interest: When processing is necessary for our business operations — for example, to improve services, maintain security, or manage our client relationships — and when those interests are not overridden by your rights and freedoms.\n\nADDITIONAL PRIVACY NOTES\n\nDo Not Track Signals Some browsers include a \"Do Not Track\" option. There is no universally accepted industry standard for honoring these signals, and we do not act on them.\n\nEU Users (GDPR Compliance) If you are located in the European Union, you have rights under the General Data Protection Regulation (GDPR), including the right to access, correct, delete, restrict, or object to processing of your personal data, and the right to data portability. Contact us to exercise those rights; we will respond in accordance with applicable law.\n\nBy using this website and our services, you acknowledge that you have read and understood this Privacy Policy.",
+    "title": "Privacy Policy — Devin Pruitt",
+    "url": "https://devinpruitt.com/privacy-policy"
+  },
+  {
+    "headings": [
+      "Professional Services Agreement."
+    ],
+    "images": [
+      {
+        "alt": "",
+        "src": "/assets/dts-shadow-tech-fanette-guilloud-photos-id9363-840babb444.jpg"
+      }
+    ],
+    "links": [
+      {
+        "href": "mailto:hello@devinpruitt.com",
+        "text": "hello@devinpruitt.com"
+      }
+    ],
+    "text": "PROFESSIONAL SERVICES AGREEMENT.\n\nLast Updated: August 30, 2026\n\n---\n\n1. AGREEMENT TO TERMS\n\nBy accessing and using this website (devinpruitt.com) and booking a consultation with Devin Pruitt, you agree to be bound by these Terms of Service. If you do not agree with any part of these terms, do not use this website or services.\n\n2. DESCRIPTION OF SERVICES\n\nDevin Pruitt provides consulting and implementation services in the following areas:\n\nPOS (Point of Sale) system implementation and migration\n\nPayment processing solutions and integration\n\nMulti-location retail operations support\n\nTechnology system migrations and deployments\n\nCannabis retail compliance and regulatory guidance\n\nStrategic planning and execution coordination\n\nServices are delivered on a project basis. The scope, timeline, and deliverables for each project will be defined in a separate agreement or project proposal.\n\n3. CONSULTATION BOOKING\n\nWhen you book a meeting through this website you agree to the following:\n\nYou will provide accurate contact information.\n\nInitial consultations are typically 30 minutes.\n\nAttendance is required; cancellations must be made at least 24 hours in advance.\n\nNo-shows may result in rescheduling requirements or additional fees as specified in your project agreement.\n\nAll meetings are conducted virtually via video conference unless otherwise specified.\n\n4. INTELLECTUAL PROPERTY\n\nAll content on this website — including text, images, logos, and design — is the intellectual property of Devin Pruitt or licensed to Devin Pruitt. You may not reproduce, distribute, or modify any content without written permission.\n\nWork product created during consulting engagements becomes the client's property upon final delivery and full payment.\n\nDevin Pruitt retains the right to use general methodologies, frameworks, and learnings from projects in future work, provided no confidential client information is disclosed.\n\n5. LIMITATION OF LIABILITY\n\nServices are provided on an \"as-is\" basis. Devin Pruitt makes reasonable efforts to deliver high-quality consulting and implementation services.\n\nDevin Pruitt is not responsible for results outside the scope of the agreed-upon project.\n\nNo guarantees are made regarding business outcomes, revenue, or financial results.\n\nDevin Pruitt is not liable for indirect, incidental, special, or consequential damages arising from services rendered, to the fullest extent permitted by law.\n\n6. CONFIDENTIALITY\n\nInformation shared during consultations and project engagements is treated as confidential.\n\nDevin Pruitt will not disclose client information without permission, except:\n\nAs required by law.\n\nTo prevent harm or illegal activity.\n\nWith the client's express consent.\n\nBoth parties agree to take reasonable steps to protect confidential information.\n\n7. PAYMENT TERMS\n\nInvoices are due within the terms specified in project agreements.\n\nLate payment may result in project suspension, additional fees, or collection actions.\n\nPayment disputes must be raised in writing within 30 days of the invoice date.\n\nAll fees and invoices are in U.S. dollars (USD).\n\n\n\n\n8. LIMITATION OF SCOPE\n\nDevin Pruitt provides consulting and implementation services only. This does NOT include:\n\nLegal advice (consult a lawyer for legal matters)\n\nAccounting or financial advice (consult a CPA for financial matters)\n\nMedical or health advice\n\nAny services outside the agreed-upon project scope\n\n9. INDEPENDENT CONTRACTOR STATUS\n\nDevin Pruitt operates as an independent consultant. No employment relationship, partnership, or agency relationship is created by engaging these services.\n\n10. CHANGES TO TERMS\n\nThese Terms of Service may be updated at any time. Continued use of this website constitutes acceptance of updated terms. The \"Last Updated\" date will reflect any changes.\n\n11. DISPUTE RESOLUTION\n\nAny disputes arising from these terms or services will be governed by the laws of New Mexico. Both parties agree to attempt resolution through good-faith discussion before pursuing legal action.\n\n12. THIRD-PARTY SERVICES\n\nThis website may use third-party services including:\n\nCal.com (for booking)\n\nCloudflare (website delivery and security)\n\nThese services have their own terms and privacy policies. Devin Pruitt is not responsible for their practices.\n\n13. CONTACT INFORMATION\n\nFor questions about these Terms of Service:\n\nDevin Pruitt\nAlbuquerque, New Mexico\nEmail: hello@devinpruitt.com\nPhone: (575) 802-5082\n\n14. ENTIRE AGREEMENT\n\nThese Terms of Service, along with any project-specific agreements, constitute the entire agreement between you and Devin Pruitt regarding services rendered. Any previous agreements or understandings are superseded.\n\nBy using this website and booking a consultation, you acknowledge that you have read, understood, and agree to these Terms of Service.",
+    "title": "Professional Services Agreement — Devin Pruitt",
+    "url": "https://devinpruitt.com/professional-consulting-services-agreement"
+  }
+]

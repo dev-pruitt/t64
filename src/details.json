@@ -1,0 +1,790 @@
+[
+  {
+    "headings": [
+      "From Cash-Only to Click-and-PIN: Launching Debit Payments in a Pandemic",
+      "THE CHALLENGE",
+      "OUR APPROACH",
+      "FINAL RESULTS",
+      "WHAT DID WE LEARN?",
+      "ELIMINATING MANUAL MENU SYNCING: DIRECT MARKETPLACE INTEGRATION AT SCALE"
+    ],
+    "images": [
+      {
+        "alt": "",
+        "src": null
+      }
+    ],
+    "links": [
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "/project-portfolio/tag/Pecos-Valley",
+        "text": "Pecos-Valley"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "https://devinpruitt.com",
+        "text": "https://devinpruitt.com"
+      },
+      {
+        "href": "/project-portfolio/eliminating-manual-menu-syncing-direct-marketplace-integration-at-scale-hkdah",
+        "text": "Next\n        Next\n        \n        ELIMINATING MANUAL MENU SYNCING: DIRECT MARKETPLACE INTEGRATION AT SCALE"
+      }
+    ],
+    "text": "FROM CASH-ONLY TO CLICK-AND-PIN: LAUNCHING DEBIT PAYMENTS IN A PANDEMIC\nProjects\nTHE CHALLENGE\n\nCannabis retail was still overwhelmingly cash-based, even as the COVID-19 pandemic made cash handling, in-person contact, and crowded checkout lines a health and operational risk. Customers wanted contact-minimized, card-like payments, but traditional card networks would not support standard cannabis credit processing, leaving operators with limited, compliance-sensitive options.​\n\nThe goal was to introduce a compliant debit solution that felt familiar to customers (insert card, enter PIN) while reducing cash on hand, speeding up checkout, and aligning with pandemic-era safety expectations—without disrupting existing store operations.​\n\nOUR APPROACH\n\nSolution Selection: Evaluated cannabis-specific payment providers and implemented Paybotic’s debit processing, which supports PIN-based debit transactions tailored for dispensaries.​\n\nCoordinated Launch: Timed deployment alongside other digital payment options to present a cohesive “new payment experience” instead of a confusing one-off change.​\n\nTerminal Rollout: Deployed Paybotic terminals across all locations, integrating them into existing checkout flows so budtenders could adopt them without changing their entire workflow.\n\nStaff & Customer Education: Trained staff on how to explain the fee structure and flow (card + PIN, like an ATM) and created in-store/online education to normalize debit as a safe, convenient option during COVID.​\n\nFINAL RESULTS\n\nSafer, Lower-Contact Checkout: Reduced reliance on cash handling during the pandemic, supporting health and safety guidance and customer comfort.​\n\nOperational Efficiency: Faster, more predictable payment flow at the register compared to counting cash and making change.\n\nReduced Cash Risk: Less cash on site lowered security risk and the operational burden of cash handling, counting, and transport.​\n\nCustomer Adoption: Customers quickly embraced the ability to pay with debit rather than needing to plan cash on hand, which aligned with broader consumer expectations for digital payments.​\n\nWHAT DID WE LEARN?\n\nMoving away from cash-only isn’t just a convenience play; it is a resilience and safety strategy in regulated, high-traffic environments. Cannabis-focused debit solutions fill a real gap where traditional card networks still refuse the category, but they must be deployed with clear education so customers understand how they work and what to expect at checkout. When payment options match mainstream retail expectations, basket size, throughput, and customer loyalty all benefit.​\n\nPecos-Valley\nNext\nELIMINATING MANUAL MENU SYNCING: DIRECT MARKETPLACE INTEGRATION AT SCALE",
+    "title": "From Cash-Only to Click-and-PIN: Launching Debit Payments in a Pandemic — Devin Pruitt",
+    "url": "https://devinpruitt.com/project-portfolio/from-cash-only-to-click-and-pin-launching-debit-payments-in-a-pandemic-89jys"
+  },
+  {
+    "headings": [
+      "ELIMINATING MANUAL MENU SYNCING: DIRECT MARKETPLACE INTEGRATION AT SCALE",
+      "THE CHALLENGE",
+      "OUR APPROACH",
+      "FINAL RESULTS",
+      "WHAT DID WE LEARN?",
+      "From Cash-Only to Click-and-PIN: Launching Debit Payments in a Pandemic",
+      "SCALING CUSTOMER SERVICE: BUILDING A CALL CENTER FOR HIGH-VOLUME INQUIRIES"
+    ],
+    "images": [
+      {
+        "alt": "",
+        "src": null
+      }
+    ],
+    "links": [
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "https://weedmaps.com",
+        "text": "Weedmaps"
+      },
+      {
+        "href": "https://Leafly.com",
+        "text": "Leafly"
+      },
+      {
+        "href": "https://dutchie.com",
+        "text": "Dutchie"
+      },
+      {
+        "href": "/book-a-meeting-with-devin",
+        "text": "Lets Chat"
+      },
+      {
+        "href": "/project-portfolio/tag/Pecos-Valley",
+        "text": "Pecos-Valley"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "https://devinpruitt.com",
+        "text": "https://devinpruitt.com"
+      },
+      {
+        "href": "/project-portfolio/from-cash-only-to-click-and-pin-launching-debit-payments-in-a-pandemic-89jys",
+        "text": "Previous\n        Previous\n        \n        From Cash-Only to Click-and-PIN: Launching Debit Payments in a Pandemic"
+      },
+      {
+        "href": "/project-portfolio/scaling-customer-service-building-a-call-center-for-high-volume-inquiries-6zwzw",
+        "text": "Next\n        Next\n        \n        SCALING CUSTOMER SERVICE: BUILDING A CALL CENTER FOR HIGH-VOLUME INQUIRIES"
+      }
+    ],
+    "text": "ELIMINATING MANUAL MENU SYNCING: DIRECT MARKETPLACE INTEGRATION AT SCALE\nProjects\n\nJun 2021 - Aug 2021\n\nTHE CHALLENGE\n\nCannabis retailers operate on multiple marketplaces: Weedmaps, Leafly, and their own e-commerce. But each marketplace has its own menu format, categories, and API. Managing product data across all three meant constant manual work: updating prices in one place, re-entering them in another, managing inventory in multiple systems, and dealing with data mismatches that confused customers.\n\nPreviously, the Pecos Valley operation had tried using third-party menu synchronization tools and manual data entry to bridge the gap. But third-party syncs introduce their own problems: delayed updates, data mapping issues, category mismatches, and an extra vendor dependency. When these options failed to sync correctly, someone had to manually fix it—wasting hours on data entry that should have been automated.\n\nThe real problem: every manual sync workflow is a source of error. Customers see different inventory on Weedmaps than what's actually in stock. Product descriptions don't match. Prices are out of sync. These inconsistencies damage customer trust and reduce marketplace conversion.\n\nWe needed direct, real-time API integration between the e-commerce platform and Weedmaps—no intermediaries, no manual steps, no data lag.\n\nOUR APPROACH\n\nWe consolidated marketplace connectivity through a single, native integration. Dutchie\n\nPlatform Evaluation: Assessed the e-commerce platform's existing marketplace partnerships and discovered it had direct, proven API connections to Weedmaps (and other major marketplaces) built into the system—eliminating the need for third-party tools.\n\nIntegration Enablement: Activated the native Weedmaps integration within the e-commerce platform, which required minimal configuration compared to third-party solutions.\n\nMulti-Location Configuration: Set up the Weedmaps sync for each location separately, ensuring proper product categorization, inventory mapping, and location-specific pricing or promotions.\n\nReal-Time Inventory Sync: Configured automatic, real-time inventory updates so product availability synced between the main system and Weedmaps every few minutes—not daily or weekly.\n\nData Mapping & Validation: Ensured product categories, pricing, images, and descriptions mapped correctly from the source system to Weedmaps, with validation checks to catch mismatches before they went live.\n\nStaff Training: Trained team members on the new workflow—now they only manage products in one place, and Weedmaps updates automatically.\n\nFINAL RESULTS\n\nEliminated Manual Data Entry: No more copying and pasting product data between systems. Update once in the source system, and Weedmaps syncs automatically.\n\nReal-Time Inventory Accuracy: Inventory updates reflected on Weedmaps within minutes instead of hours or days. Customers saw accurate availability, reducing \"in stock on Weedmaps, sold out in store\" frustration.\n\nIncreased Menu Accuracy & Consistency: Product descriptions, pricing, images, and categories all synced correctly. No more data mismatches confusing customers across channels.\n\nReduced Operational Burden: Staff no longer spent hours reconciling inventory across platforms. Those hours shifted to customer-facing work.\n\nImproved Weedmaps Visibility: Accurate, up-to-date menu and inventory on Weedmaps meant better customer experience on the largest cannabis discovery platform, leading to higher conversion and customer satisfaction.\n\nExceeded Sales Goals: The combination of accurate inventory, consistent product information, and seamless customer experience across platforms drove sales performance beyond original projections during a critical market transition (medical to recreational).\n\nWHAT DID WE LEARN?\n\nDirect integration beats third-party middleware. Every third-party sync tool adds a layer of complexity, potential failure points, and data lag. A native API integration directly from your core system to the marketplace is faster, more reliable, and eliminates vendor dependency.\n\nMarketplace visibility compounds with accuracy. When your menu on Weedmaps is accurate, current, and trustworthy, conversion improves. Customers commit to visiting when they can rely on what they see online matching reality.\n\nReal-time inventory sync is operational excellence, not a nice-to-have. The cost of stale inventory data (wrong stock levels, out-of-stock items still showing, sold-out products appearing available) exceeds the cost of implementing real-time sync. Every marketplace lookup should return current data.\n\nSingle-source-of-truth data reduces errors exponentially. When products are managed in one place and synced everywhere, reconciliation becomes automatic. Staff data entry errors drop to zero because there's no manual entry to mess up.\n\nMarketplace transitions (like medical to recreational) require flawless operations. During regulatory transitions, accuracy and speed matter. Getting inventory and product information right on the first try—without manual fixes—is the difference between capturing growth and losing sales to more prepared competitors.\n\nReady to automate marketplace sync and eliminate manual data entry? Lets Chat\n\nPecos-Valley\nPrevious\nFrom Cash-Only to Click-and-PIN: Launching Debit Payments in a Pandemic\nNext\nSCALING CUSTOMER SERVICE: BUILDING A CALL CENTER FOR HIGH-VOLUME INQUIRIES",
+    "title": "ELIMINATING MANUAL MENU SYNCING: DIRECT MARKETPLACE INTEGRATION AT SCALE — Devin Pruitt",
+    "url": "https://devinpruitt.com/project-portfolio/eliminating-manual-menu-syncing-direct-marketplace-integration-at-scale-hkdah"
+  },
+  {
+    "headings": [
+      "SCALING CUSTOMER SERVICE: BUILDING A CALL CENTER FOR HIGH-VOLUME INQUIRIES",
+      "THE CHALLENGE",
+      "OUR APPROACH",
+      "FINAL RESULTS",
+      "WHAT DID WE LEARN?",
+      "ELIMINATING MANUAL MENU SYNCING: DIRECT MARKETPLACE INTEGRATION AT SCALE",
+      "Navigating Vendor Disruption: Seamless Migration Without Losing Marketplace Reach"
+    ],
+    "images": [
+      {
+        "alt": "",
+        "src": null
+      }
+    ],
+    "links": [
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "https://mightycall.com",
+        "text": "MightyCall"
+      },
+      {
+        "href": "https://dutchie.com",
+        "text": "Dutchie e-commerce platform"
+      },
+      {
+        "href": "https://devinpruitt.com/#lets-chat",
+        "text": "Lets Chat"
+      },
+      {
+        "href": "/project-portfolio/tag/Pecos-Valley",
+        "text": "Pecos-Valley"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "https://devinpruitt.com",
+        "text": "https://devinpruitt.com"
+      },
+      {
+        "href": "/project-portfolio/eliminating-manual-menu-syncing-direct-marketplace-integration-at-scale-hkdah",
+        "text": "Previous\n        Previous\n        \n        ELIMINATING MANUAL MENU SYNCING: DIRECT MARKETPLACE INTEGRATION AT SCALE"
+      },
+      {
+        "href": "/project-portfolio/navigating-vendor-disruption-seamless-migration-without-losing-marketplace-reach-423gc",
+        "text": "Next\n        Next\n        \n        Navigating Vendor Disruption: Seamless Migration Without Losing Marketplace Reach"
+      }
+    ],
+    "text": "SCALING CUSTOMER SERVICE: BUILDING A CALL CENTER FOR HIGH-VOLUME INQUIRIES\nProjects\n\nSep 2022 - Oct 2022\n\nTHE CHALLENGE\n\nMulti-location cannabis retailers face a fundamental customer service problem: peak call volume vastly outpaces staff capacity. Budtenders are tied to the sales floor. Front desk staff can't leave the register. Calls ring through, customers wait, and many hang up before anyone picks up—lost sales, lost customer trust, unanswered compliance questions.\n\nDuring peak hours (evenings, weekends, promotional events), call volume can spike to thousands of inquiries per week across all locations. Customers are calling to check product availability, ask about promotions, verify inventory before coming in, request compliance information, and make purchase decisions. Every missed call is a customer going to a competitor.\n\nBut hiring enough in-store staff to handle both retail and a call center creates structural inefficiency: you're paying people to sit on phones during low-traffic times, and they still can't keep up during peak hours.\n\nWe needed a dedicated call center infrastructure that could:\n\nHandle peak call volume without burdening in-store staff\n\nRoute calls to trained agents who could answer compliance-heavy questions, check inventory in real-time, and close sales\n\nIntegrate with e-commerce and inventory systems so callers got accurate, current information\n\nScale elastically—handling 3,000+ calls per week during peak times without maintaining that capacity year-round\n\nOUR APPROACH\n\nWe built dedicated infrastructure instead of trying to solve this in-store.\n\nPlatform Selection: Chose enterprise VoIP call center software (MightyCall) with cloud-based architecture so agents could work from anywhere, call routing could be intelligent, and the system could scale up and down without hardware investment.\n\nE-Commerce Integration: Connected the call center system to Dutchie e-commerce platform so agents could check real-time inventory, customer order history, and pricing during calls—turning customer inquiries into informed sales conversations.\n\nAgent Training & Workflows: Developed training protocols for call center agents on product knowledge, compliance requirements, inventory navigation, and sales techniques specific to cannabis retail.\n\nIVR Routing: Set up intelligent phone routing (IVR) so calls were directed to the right department—inventory checks to one team, compliance questions to another, sales to trained agents—reducing average handle time.\n\nCall Analytics & Optimization: Implemented real-time monitoring and reporting to track call volume, wait times, and agent performance, enabling continuous optimization.\n\nFINAL RESULTS\n\nHandled Peak Volume Without In-Store Friction: During peak hours, the call center managed 3,000+ weekly calls while budtenders stayed focused on in-store customers. No missed calls meant no lost sales to competitors.\n\nReal-Time Inventory Information: Agents had live access to Dutchie inventory data, so customers got accurate stock information and could make confident purchasing decisions—often leading to immediate in-store or online orders.\n\nImproved Customer Satisfaction: Calls were answered quickly by trained agents instead of ringing to a busy store. Faster resolution time and knowledgeable responses built customer confidence and brand loyalty.\n\nSales Conversion During Information Calls: What started as a simple inventory check often converted to a sale. Agents could answer product questions, describe effects and usage, navigate compliance, and close orders during the call.\n\nScalable Infrastructure: The cloud-based VoIP system scaled to handle volume spikes during promotions, 4/20, holidays, or new product launches without hiring overhead.\n\nCompetitive Differentiation: Industry-first capability in the market. Competitors were still letting customers' calls ring through while this operation answered every call with a knowledgeable agent.\n\nWHAT DID WE LEARN?\n\nCall centers are revenue infrastructure, not just cost centers. Every missed call is a customer going elsewhere. A dedicated call center that integrates with inventory systems turns information inquiries into sales opportunities—customers calling to check availability often buy if they can get quick answers.\n\nReal-time data access changes the dynamic. When call center agents have live inventory, customer history, and pricing information, they become sales extensions, not just information gatekeepers. The difference is measurable in conversion rates.\n\nPeak elasticity matters more than average capacity. Most cannabis retailers think about customer service in terms of average traffic. But peak hours (evenings, weekends, promotions) create 3-5x volume spikes. Trying to staff for peaks creates waste during normal times. Cloud infrastructure lets you pay for scale when you need it.\n\nCompliance questions benefit from dedicated expertise. Cannabis compliance is intricate—product recommendations can have legal implications. Trained call center agents who know the regulations reduce compliance risk and build customer trust better than overworked budtenders answering between register transactions.\n\nFirst-mover advantage in service excellence is real. When competitors are still letting calls go unanswered and customers are reaching voicemail, being the operator that picks up immediately becomes a market differentiator. Customers remember who answered.\n\nReady to build customer service infrastructure that scales? Lets Chat\n\nPecos-Valley\nPrevious\nELIMINATING MANUAL MENU SYNCING: DIRECT MARKETPLACE INTEGRATION AT SCALE\nNext\nNavigating Vendor Disruption: Seamless Migration Without Losing Marketplace Reach",
+    "title": "SCALING CUSTOMER SERVICE: BUILDING A CALL CENTER FOR HIGH-VOLUME INQUIRIES — Devin Pruitt",
+    "url": "https://devinpruitt.com/project-portfolio/scaling-customer-service-building-a-call-center-for-high-volume-inquiries-6zwzw"
+  },
+  {
+    "headings": [
+      "Navigating Vendor Disruption: Seamless Migration Without Losing Marketplace Reach",
+      "SCALING CUSTOMER SERVICE: BUILDING A CALL CENTER FOR HIGH-VOLUME INQUIRIES",
+      "FROM CHAOS TO COHESION - moving 20 LOCATIONS UNDER A SINGLE PLATFORM"
+    ],
+    "images": [
+      {
+        "alt": "",
+        "src": null
+      }
+    ],
+    "links": [
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "/book-a-meeting-with-devin",
+        "text": "Lets Chat"
+      },
+      {
+        "href": "/project-portfolio/tag/Pecos-Valley",
+        "text": "Pecos-Valley"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "https://devinpruitt.com",
+        "text": "https://devinpruitt.com"
+      },
+      {
+        "href": "/project-portfolio/scaling-customer-service-building-a-call-center-for-high-volume-inquiries-6zwzw",
+        "text": "Previous\n        Previous\n        \n        SCALING CUSTOMER SERVICE: BUILDING A CALL CENTER FOR HIGH-VOLUME INQUIRIES"
+      },
+      {
+        "href": "/project-portfolio/from-chaos-to-cohesion-consolidating-20-locations-under-a-single-platform-m67b2",
+        "text": "Next\n        Next\n        \n        FROM CHAOS TO COHESION - moving 20 LOCATIONS UNDER A SINGLE PLATFORM"
+      }
+    ],
+    "text": "NAVIGATING VENDOR DISRUPTION: SEAMLESS MIGRATION WITHOUT LOSING MARKETPLACE REACH\nProjects\n\nDec 2020 - Jan 2021\n\nTHE CHALLENGE\n\nIn January 2021, Fyllo—a cannabis marketing and compliance platform—acquired DataOwl, the e-commerce and loyalty provider managing our online store infrastructure and marketplace integrations. The acquisition meant DataOwl's product roadmap was being folded into Fyllo's broader platform, which created immediate uncertainty: our e-commerce setup, built on DataOwl's infrastructure, was now part of a vendor consolidation that didn't prioritize our specific use case.\n\nMore critically, our Leafly integration—the API sync that kept our products visible and purchasable on the largest cannabis consumer discovery platform in North America—was tied to DataOwl's system. If that integration wasn't maintained or properly transitioned, our product listings would go dark on Leafly, cutting off access to hundreds of thousands of potential customers.\n\nWe faced a compressed timeline to migrate our entire e-commerce setup to a new platform (I Heart Jane) while simultaneously ensuring our Leafly API sync transferred cleanly. Any gap in that transition meant lost visibility, lost sales, and potential damage to our relationship with Leafly. The pressure was real: vendor acquisitions create urgent windows where you either migrate quickly or lose leverage.\n\nWe needed a new e-commerce platform that had proven Leafly integration, could accept our migrated data without data loss, and could take over the API credential handoff from DataOwl—all while maintaining zero downtime on our storefront.\n\nOUR APPROACH\n\nWe didn't treat this as a simple platform swap. We treated it as a multi-system orchestration with tight sequencing and coordination.\n\nStrategic Platform Selection: Evaluated e-commerce platforms specifically for native, proven integrations with Leafly. We chose I Heart Jane because it had direct API support for Leafly sync—no custom development needed, just credential transfer.\n\nData Mapping & Preparation: Audited our complete product catalog, pricing, inventory, and metadata on DataOwl to understand what needed to move and how it would map into Jane's data structure.\n\nAPI Credential Transfer Planning: Coordinated directly with DataOwl, Jane, and Leafly to plan the exact sequence and timing for moving our API key from DataOwl's system to Jane's. This was critical—one wrong step and the sync breaks.\n\nParallel Environment Setup: Set up Jane with a complete copy of our product data and validated that Leafly could successfully read and sync data from Jane's API before we touched the live system.\n\nCutover Sequencing: Executed a carefully timed migration where we tested the Leafly sync on the new system, validated data accuracy, then performed the final API credential switch during a planned low-traffic window to minimize any sync disruption.\n\nMulti-Party Coordination: Maintained constant communication with Jane's implementation team, Leafly's integration support, and our internal operations team to coordinate handoffs and troubleshoot any issues in real time.\n\nFINAL RESULTS\n\nZero Downtime: Migrated from DataOwl to Jane without any gap in storefront availability or customer ordering capability.\n\nPreserved Leafly Integration: Product listings remained live and synced on Leafly throughout the entire transition—no products disappeared from the marketplace, no lost visibility.\n\nAccurate Data Transfer: All product data, pricing, and inventory transferred correctly from DataOwl to Jane. Leafly sync validated data accuracy on day one of the new system.\n\nFaster Integrations: Moving to a platform with native Leafly support meant any future marketplace integrations would require configuration, not custom API development. We gained operational speed for future growth.\n\nVendor Independence: By choosing a platform with proven marketplace integrations instead of custom builds, we reduced our dependency on DataOwl and created flexibility to move away from vendors that no longer serve our needs.\n\nWHAT DID WE LEARN?\n\nMarketplace integration is operational infrastructure, not a feature you can rebuild on the fly. When a large percentage of your customer discovery happens on third-party platforms like Leafly, your ability to maintain that presence through vendor transitions determines whether you survive the transition or lose revenue during it.\n\nPre-built integrations are more valuable than you realize until you need them. A platform with native, proven API support for your key marketplaces is worth more than a \"cheaper\" platform that requires custom development. When vendors change (and they will), pre-built integrations let you migrate fast. Custom integrations trap you with the original vendor.\n\nVendor risk compounds when you have dependencies. DataOwl's acquisition wasn't a surprise—vendor consolidation is normal in growing markets. But we had built our e-commerce entirely on DataOwl's platform. Single-vendor dependency means you're along for the ride whenever they get acquired or pivot. Building around platforms with proven marketplace integrations creates optionality and reduces your leverage risk.\n\nData validation during migration prevents silent failures that damage customer trust. A product listing that syncs to Leafly but with wrong pricing, missing inventory, or corrupted data is worse than no listing at all. We validated every step—both in the test environment and immediately after cutover—to catch issues before customers saw them.\n\nCoordination timing is everything in multi-system migrations. The DataOwl-to-Jane transition involved three separate systems (DataOwl, Jane, and Leafly) that all needed to handoff data correctly. One misaligned step and the whole sequence breaks. Success required explicit sequencing, validation gates, and clear communication with all parties about what each step depended on.\n\nNeed to migrate platforms without losing marketplace reach? Lets Chat\n\nPecos-Valley\nPrevious\nSCALING CUSTOMER SERVICE: BUILDING A CALL CENTER FOR HIGH-VOLUME INQUIRIES\nNext\nFROM CHAOS TO COHESION - moving 20 LOCATIONS UNDER A SINGLE PLATFORM",
+    "title": "Navigating Vendor Disruption: Seamless Migration Without Losing Marketplace Reach — Devin Pruitt",
+    "url": "https://devinpruitt.com/project-portfolio/navigating-vendor-disruption-seamless-migration-without-losing-marketplace-reach-423gc"
+  },
+  {
+    "headings": [
+      "FROM CHAOS TO COHESION - moving 20 LOCATIONS UNDER A SINGLE PLATFORM",
+      "Navigating Vendor Disruption: Seamless Migration Without Losing Marketplace Reach",
+      "TAILORED MUSIC STRATEGY FOR MULTI-LOCATION CANNABIS RETAIL"
+    ],
+    "images": [
+      {
+        "alt": "121-eubank-dutchie-pos-hardwear-setup.JPG",
+        "src": null
+      },
+      {
+        "alt": "Devin-final-day-dutchie-setup-hardwear.jpeg",
+        "src": null
+      },
+      {
+        "alt": "dutchie-e-commerce-ipads.jpeg",
+        "src": null
+      },
+      {
+        "alt": "dutchie-hardware-boxed-elo-registers.jpeg",
+        "src": null
+      },
+      {
+        "alt": "dutchie-iPad-online-menu-unboxing.jpeg",
+        "src": null
+      },
+      {
+        "alt": "dutchie-online-menu-iPad-fully-configured.jpeg",
+        "src": null
+      },
+      {
+        "alt": "Dutchie-payments-beta-pin-debit.jpeg",
+        "src": null
+      },
+      {
+        "alt": "dutchie-pos-ELO-hardware-boxed-ruidoso.jpeg",
+        "src": null
+      },
+      {
+        "alt": "Dutchie-pos-elo-load-up-screen-first-time.jpeg",
+        "src": null
+      },
+      {
+        "alt": "dutchie-pos-software-embedded-chrome-windows-computer-almagordo.jpeg",
+        "src": null
+      },
+      {
+        "alt": "Dutchie-presentation-doc-to-greathouse-brothers.JPG",
+        "src": null
+      },
+      {
+        "alt": "Elo-dutchie-beta-leaf-logix-pos.jpeg",
+        "src": null
+      },
+      {
+        "alt": "first-view-of-dutchie-pos-lucky-leaf-expo-new-mexico-2022.JPG",
+        "src": null
+      },
+      {
+        "alt": "montgomery-albuquerque-dutchie-hp-windows-pos-image.JPG",
+        "src": null
+      },
+      {
+        "alt": "Pecos-office-ruidoso-fulled-dutchie-hardwear.jpeg",
+        "src": null
+      },
+      {
+        "alt": "receipt-graphic-print-pecos-valley.JPG",
+        "src": null
+      },
+      {
+        "alt": "Roswell-main-dutchie-pos-setup.jpeg",
+        "src": null
+      },
+      {
+        "alt": "ruidoso-dutchie-registers-pos-setup.jpeg",
+        "src": null
+      },
+      {
+        "alt": "Ruidoso-final-config-dutchie-pos-after-beta.jpeg",
+        "src": null
+      },
+      {
+        "alt": "",
+        "src": null
+      }
+    ],
+    "links": [
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "/book-a-meeting-with-devin",
+        "text": "Lets Chat"
+      },
+      {
+        "href": "/project-portfolio/tag/Pecos-Valley",
+        "text": "Pecos-Valley"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "https://devinpruitt.com",
+        "text": "https://devinpruitt.com"
+      },
+      {
+        "href": "/project-portfolio/navigating-vendor-disruption-seamless-migration-without-losing-marketplace-reach-423gc",
+        "text": "Previous\n        Previous\n        \n        Navigating Vendor Disruption: Seamless Migration Without Losing Marketplace Reach"
+      },
+      {
+        "href": "/project-portfolio/tailored-music-strategy-for-multi-location-cannabis-retail-exn24-wljtx",
+        "text": "Next\n        Next\n        \n        TAILORED MUSIC STRATEGY FOR MULTI-LOCATION CANNABIS RETAIL"
+      }
+    ],
+    "text": "FROM CHAOS TO COHESION - MOVING 20 LOCATIONS UNDER A SINGLE PLATFORM\nProjects\nTHE CHALLENGE\n\nMulti-location retailers were running fragmented systems. Point of sale at one location, e-commerce on another platform, payments through a third, cultivation and manufacturing data scattered elsewhere. Each system required manual API integrations, custom workflows, and constant reconciliation. Data didn't flow—it got stuck in silos.\n\nThe friction compounded at every level: checkout took longer, financial reporting lagged behind actual sales, inventory visibility was incomplete, and scaling to new locations meant rebuilding infrastructure from scratch for each one.\n\nWe needed to unify the entire operation under a single platform purpose-built for retail at scale.\n\nOUR APPROACH\n\nWe didn't add more layers. We consolidated.\n\nPlatform Selection: Chose an enterprise platform that unified point of sale, e-commerce, payments, inventory, cultivation, and manufacturing into one system—eliminating the need for custom API work.\n\n20-Location Migration: Moved all locations simultaneously to minimize operational disruption, with rollout sequencing to manage staff training and transition.\n\nData Integration: Consolidated procurement, accounting, sales, labor, and inventory data into a single interface so decision-makers had one source of truth.\n\nReal-Time Synchronization: Set up automatic syncing between retail, e-commerce, payments, and backend operations so data flowed seamlessly without manual reconciliation.\n\nStaff Training & Support: Trained teams across all locations and provided ongoing support to ensure smooth adoption and self-sufficiency.\n\nTHE OUTCOME\n\nWe turned disjointed systems into a single, reliable operational stack.\n\nCheckout speed improved across locations, reducing average transaction time and decreasing abandoned carts online.\n\nFinancial reporting moved from lag to near real-time, enabling daily P&L visibility and faster, more accurate forecasting.\n\nInventory visibility reached enterprise-wide accuracy—stock levels and replenishment needs became predictable instead of reactive.\n\nNew-location rollouts shrank from months of custom integration to standardized deployment measured in days.\n\nOperational overhead dropped: fewer manual reconciliations, reduced IT maintenance, and a smaller third-party vendor footprint.\n\nWHY THIS WORKS\n\nYou either simplify to scale or you inherit complexity at every new step. We removed the integrations that created failure points and gave operators one system they could trust. The result isn’t just fewer tools — it’s a single source of truth that frees teams to focus on retail, not firefighting.\n\nIf you’re running on duct-taped integrations and disparate systems, you’re paying for the complexity every day. Consolidate the stack, standardize rollout, and get real-time data that drives decisions—not delays.\n\nFINAL RESULTS\n\n26% Reduction in Checkout Time\n\nStreamlined POS transactions moved customers through the funnel faster, improving throughput and customer satisfaction across all locations.\n\nSynchronized Payments\n\nEliminated manual payment reconciliation and associated errors. Financial reporting became real-time and accurate.\n\nComplete Supply Chain Visibility\n\nFrom seed to shelf to customer, inventory data was synchronized across cultivation, manufacturing, retail, and e-commerce channels—enabling real-time decision-making.\n\nScalability for Growth\n\nThe unified platform was so efficient that the operation scaled to four additional locations within one year without infrastructure strain.\n\nData-Driven Operations\n\nIntegrated procurement, accounting, and sales data into a single dashboard, enabling cost management and strategic decisions grounded in real numbers, not estimates.\n\nWHAT DID WE LEARN?\n\nFragmented systems have hidden costs that only become visible during consolidation.\n\nManual reconciliation, duplicate data entry, and siloed decision-making drain far more time and money than most operators realize. The true cost of integration is not the migration—it's the ongoing operational friction you still carry when systems aren’t consolidated.\n\nPurpose-built enterprise platforms are worth the investment.\n\nA system designed for multi-location retail with unified POS, e-commerce, and backend operations compounds efficiency across every function. This isn’t about stacking best-of-breed tools; it’s about using a cohesive platform built for your actual workflow.\n\nCheckout speed is a competitive advantage.\n\nA 26% reduction in transaction time isn’t just a metric—it's a measurable increase in throughput and customer satisfaction. At scale, every second converts to revenue and loyalty.\n\nUnified data enables agile scaling.\n\nWhen every location runs the same system and all data flows into one place, adding a new location is a configuration task—not a rebuild. Consolidated operators scale faster because they eliminate repetitive implementation work and operational surprises.\n\nBOTTOM LINE Consolidation wins. Invest in a unified platform that matches your operational reality. You’ll cut transaction friction, stop throwing time at reconciliation, get real-time financials, and make expansion a predictable, repeatable process. Results matter — go all-in on systems that deliver them.\n\n---\n\n**Ready to consolidate your operations?* Lets Chat\n\nPecos-Valley\nPrevious\nNavigating Vendor Disruption: Seamless Migration Without Losing Marketplace Reach\nNext\nTAILORED MUSIC STRATEGY FOR MULTI-LOCATION CANNABIS RETAIL",
+    "title": "FROM CHAOS TO COHESION - moving 20 LOCATIONS UNDER A SINGLE PLATFORM — Devin Pruitt",
+    "url": "https://devinpruitt.com/project-portfolio/from-chaos-to-cohesion-consolidating-20-locations-under-a-single-platform-m67b2"
+  },
+  {
+    "headings": [
+      "TAILORED MUSIC STRATEGY FOR MULTI-LOCATION CANNABIS RETAIL",
+      "THE CHALLENGE",
+      "OUR APPROACH",
+      "FINAL RESULTS",
+      "WHAT DID WE LEARN?",
+      "FROM CHAOS TO COHESION - moving 20 LOCATIONS UNDER A SINGLE PLATFORM",
+      "Deploying Real-Time Digital Menus Across In-Store Screens"
+    ],
+    "images": [
+      {
+        "alt": "",
+        "src": null
+      }
+    ],
+    "links": [
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "/project-portfolio/tag/Pecos-Valley",
+        "text": "Pecos-Valley"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "https://devinpruitt.com",
+        "text": "https://devinpruitt.com"
+      },
+      {
+        "href": "/project-portfolio/from-chaos-to-cohesion-consolidating-20-locations-under-a-single-platform-m67b2",
+        "text": "Previous\n        Previous\n        \n        FROM CHAOS TO COHESION - moving 20 LOCATIONS UNDER A SINGLE PLATFORM"
+      },
+      {
+        "href": "/project-portfolio/deploying-real-time-digital-menus-across-in-store-screens-6nftm",
+        "text": "Next\n        Next\n        \n        Deploying Real-Time Digital Menus Across In-Store Screens"
+      }
+    ],
+    "text": "TAILORED MUSIC STRATEGY FOR MULTI-LOCATION CANNABIS RETAIL\nProjects\nTHE CHALLENGE\n\nPecos Valley Production operates multiple locations with varying customer demographics. Generic, one-size-fits-all music playlists weren't resonating. The audio environment wasn't reflecting who customers actually were or what they wanted—it was just noise in the background.\n\nWe needed to understand what music actually moved customers, kept them in-store longer, and subtly influenced purchasing behavior across different locations.\n\nOUR APPROACH\n\nWe didn't guess. We analyzed.\n\nDemographic Analysis: Broke down age, location, peak traffic times, and cultural preferences across all stores\n\nData-Driven Selection: Built a playlist framework based on actual customer data, not assumptions\n\nLocalized Strategy: Deployed different music profiles for each location—what works in one store doesn't work in another\n\nTime-of-Day Optimization: Adjusted music strategy by time of day to match customer energy and shopping patterns\n\nFINAL RESULTS\n\nThe strategy delivered measurable outcomes:\n\nIncreased Dwell Time: Customers stayed in stores longer\n\nImproved Satisfaction: Customer perception and brand loyalty improved\n\nEmployee Morale: Staff felt more engaged in a better-tuned environment\n\nSales Influence: Subtle but real impact on purchasing behavior\n\nOperational Efficiency: More coordinated, intentional approach to store experience\n\nWHAT DID WE LEARN?\n\nDetails matter at scale. You can't broadcast one thing to everyone and expect consistent results.\n\nUnderstanding your actual audience—not the one you think you have—and tailoring every touchpoint (including the things people don't actively notice, like music) compounds into real business outcomes.\n\nThis project sits at the intersection\n\nPecos-Valley\nPrevious\nFROM CHAOS TO COHESION - moving 20 LOCATIONS UNDER A SINGLE PLATFORM\nNext\nDeploying Real-Time Digital Menus Across In-Store Screens",
+    "title": "TAILORED MUSIC STRATEGY FOR MULTI-LOCATION CANNABIS RETAIL — Devin Pruitt",
+    "url": "https://devinpruitt.com/project-portfolio/tailored-music-strategy-for-multi-location-cannabis-retail-exn24-wljtx"
+  },
+  {
+    "headings": [
+      "Deploying Real-Time Digital Menus Across In-Store Screens",
+      "TAILORED MUSIC STRATEGY FOR MULTI-LOCATION CANNABIS RETAIL",
+      "MULTILINGUAL NATIVE E-COMMERCE STRATEGY"
+    ],
+    "images": [
+      {
+        "alt": "2023-04-19_13-53-27_195.jpeg",
+        "src": null
+      },
+      {
+        "alt": "1421197C-8BD1-42EA-BE5B-CF0EFD365375.JPG",
+        "src": null
+      },
+      {
+        "alt": "IMG_2948.JPG",
+        "src": null
+      },
+      {
+        "alt": "2022-08-20_12-56-06_648.png",
+        "src": null
+      },
+      {
+        "alt": "",
+        "src": null
+      }
+    ],
+    "links": [
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "/book-a-meeting-with-devin",
+        "text": "Lets Chat"
+      },
+      {
+        "href": null,
+        "text": "View fullsize"
+      },
+      {
+        "href": null,
+        "text": "View fullsize"
+      },
+      {
+        "href": null,
+        "text": "View fullsize"
+      },
+      {
+        "href": null,
+        "text": "View fullsize"
+      },
+      {
+        "href": "/project-portfolio/tag/Pecos-Valley",
+        "text": "Pecos-Valley"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "https://devinpruitt.com",
+        "text": "https://devinpruitt.com"
+      },
+      {
+        "href": "/project-portfolio/tailored-music-strategy-for-multi-location-cannabis-retail-exn24-wljtx",
+        "text": "Previous\n        Previous\n        \n        TAILORED MUSIC STRATEGY FOR MULTI-LOCATION CANNABIS RETAIL"
+      },
+      {
+        "href": "/project-portfolio/multilingual-native-e-commerce-strategy-2c94k",
+        "text": "Next\n        Next\n        \n        MULTILINGUAL NATIVE E-COMMERCE STRATEGY"
+      }
+    ],
+    "text": "DEPLOYING REAL-TIME DIGITAL MENUS ACROSS IN-STORE SCREENS\nProjects\nTHE CHALLENGE\n\nA critical vendor discontinued their in-store digital menu product, leaving locations without a functioning display system. The previous solution was deeply embedded across multiple stores, so losing it created an immediate operational gap—inventory was no longer visible to customers at point of sale, staff couldn't manage real-time stock updates, and the in-store experience became fragmented. We needed a replacement fast. More than speed, we needed a purpose-built solution for cannabis retail that actually improved on the legacy system, not just replicated it.\n\nOUR APPROACH\n\nWe refused a band‑aid. We evaluated the market and implemented a platform built for cannabis retail from the ground up.\n\nSystem selection: Picked a platform designed specifically for cannabis dispensaries — not an adapted general-retail product — with native POS integration and real-time inventory sync.\n\nData migration: Migrated all product data from the legacy system into the new platform while auditing for accuracy, missing SKUs, pricing discrepancies, and metadata gaps.\n\nCustomization & branding: Configured menu layouts, category hierarchies, product cards, and visual styling to match the brand so the in-store experience felt intentional and premium, not generic.\n\nReal-time inventory: Implemented automatic syncing between POS and digital displays so menus reflected live stock levels, removing the need for manual updates and eliminating oversells.\n\nStaff enablement: Built practical training protocols and quick-reference guides so store teams could manage, update, and troubleshoot the system themselves — enabling independence rather than vendor dependence.\n\nOUTCOME\n\nWe restored in-store digital menus across locations quickly, with fewer errors and a more polished customer experience than before. Key results included:\n\nLive product visibility at point of sale, eliminating guesswork for customers and staff.\n\nNear-zero inventory discrepancies on displays due to automated POS syncing.\n\nFaster onboarding for staff to manage menus and handle exceptions without outside support.\n\nA branded, consistent in-store experience that elevated trust and reduced friction at checkout.\n\nWe didn't do a partial fix. We replaced a discontinued product with a system designed for the category, integrated it end-to-end, and left the team empowered to run it. Real outcomes, not just promises.\n\n\nFINAL RESULTS\n\nSeamless Transition Migrated from one system to another with minimal disruption to customer experience or daily operations. Cut downtime to near-zero and preserved transaction flow so staff could keep serving customers without switching gears.\n\nFaster Load Times New system displayed menus quicker, reducing lag and improving the in-store browsing experience. Pages and menus render fast enough that browsing feels instantaneous, increasing throughput and reducing abandoned interactions.\n\nImproved Product Discoverability Dynamic menu layouts and real-time inventory made it easier for customers to see what was available and make purchasing decisions. Relevant items surface automatically, increasing upsells and decreasing decision time.\n\nStaff Autonomy Training ensured team members could manage the system independently, reducing support tickets and enabling quick updates without external dependencies. Day-to-day ops no longer require vendors — staff make updates, troubleshoot, and iterate.\n\nEnhanced In-Store Experience Real-time inventory synced with POS, so what customers saw on screen matched what was actually in stock—eliminating frustration and building trust. Reduced manual overrides and cash reconciliations; better customer satisfaction and fewer returns.\n\nWHAT DID WE LEARN?\n\nVendor relationships matter. Vendor independence matters more.\n\nWhen a critical supplier discontinues a product, you can't improvise. You need a migration plan that keeps the store running. Systems that integrate cleanly with your POS and can be swapped without breaking operations are a competitive advantage — not a convenience.\n\nPurpose-built tools beat generalist add-ons.\n\nCannabis retail isn't retail-lite. It has unique workflows and compliance rules. Tools built for those realities move faster, integrate more deeply, and require fewer workarounds than generic POS extensions.\n\nStaff training is infrastructure.\n\nA powerful system is worthless if your team can't use it. Invest in clear, practical training up front. It prevents constant support calls, reduces mistakes, and lets your staff optimize processes themselves over time.\n\nReal-time inventory = customer trust + higher conversion.\n\nCustomers don't buy what they can't see. Screens that show out-of-stock items kill credibility and sales. Accurate, live inventory on your in-store displays raises conversion and builds repeat business.\n\nNeed to upgrade your in-store digital presence? Lets Chat\n\nView fullsize\nView fullsize\nView fullsize\nView fullsize\nPecos-Valley\nPrevious\nTAILORED MUSIC STRATEGY FOR MULTI-LOCATION CANNABIS RETAIL\nNext\nMULTILINGUAL NATIVE E-COMMERCE STRATEGY",
+    "title": "Deploying Real-Time Digital Menus Across In-Store Screens — Devin Pruitt",
+    "url": "https://devinpruitt.com/project-portfolio/deploying-real-time-digital-menus-across-in-store-screens-6nftm"
+  },
+  {
+    "headings": [
+      "MULTILINGUAL NATIVE E-COMMERCE STRATEGY",
+      "THE CHALLENGE",
+      "OUR APPROACH",
+      "FINAL RESULTS",
+      "WHAT DID WE LEARN?",
+      "Deploying Real-Time Digital Menus Across In-Store Screens",
+      "Dutchie Hub Deployment"
+    ],
+    "images": [
+      {
+        "alt": "",
+        "src": null
+      }
+    ],
+    "links": [
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "https://leafbridge.io/",
+        "text": "https://leafbridge.io/"
+      },
+      {
+        "href": "/book-a-meeting-with-devin",
+        "text": "Lets Chat"
+      },
+      {
+        "href": "/project-portfolio/tag/Pecos-Valley",
+        "text": "Pecos-Valley"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "https://devinpruitt.com",
+        "text": "https://devinpruitt.com"
+      },
+      {
+        "href": "/project-portfolio/deploying-real-time-digital-menus-across-in-store-screens-6nftm",
+        "text": "Previous\n        Previous\n        \n        Deploying Real-Time Digital Menus Across In-Store Screens"
+      },
+      {
+        "href": "/project-portfolio/dutchie-hub-pay-by-bank-deployment-jxmez",
+        "text": "Next\n        Next\n        \n        Dutchie Hub Deployment"
+      }
+    ],
+    "text": "MULTILINGUAL NATIVE E-COMMERCE STRATEGY\nProjects\nPlay\n00:00\n00:00\nUnmute\nSettings\nEnter fullscreen\n00:00\nTHE CHALLENGE\n\nCannabis operators were stuck with embedded menu iframes—generic, not personalized, and invisible to search engines. These templates didn't serve non-English-speaking customers, didn't rank for organic search, and felt disconnected from the brand's actual voice and customer experience.\n\nThe real problem: customers in diverse markets start their journey in search, not at the store door. If your menu isn't discoverable and doesn't speak their language, you're losing them before they ever see your products.\n\nOUR APPROACH\n\nWe didn't accept the limitations of embedded menus. We built native.\n\nMultilingual Architecture: Created product menus and category pages in multiple languages so customers could browse and purchase in their preferred language—not just English.\n\nSEO-Optimized Infrastructure: Built on WordPress with native Dutchie Plus integration, giving every product page, category page, and location page the SEO foundation to rank across Google, Bing, Yahoo, and other search engines. For full details, see https://leafbridge.io/\n\nLocalized Brand Experience: Designed the UX to feel native to the brand, not like a generic template overlay—so customers saw a cohesive experience from search result to checkout.\n\nFINAL RESULTS\n\nExpanded Reach: Access to non-English-speaking markets increased traffic from customers who couldn't find your products before.\n\nImproved Discoverability: Native SEO infrastructure captured demand across multiple languages and search engines—bringing qualified customers directly to products.\n\nBetter Conversion: When language and UX align, customers move through the funnel faster. Search-to-checkout friction decreased significantly.\n\nBrand Consistency: E-commerce felt like an extension of the brand, not a third-party bolt-on, which strengthened customer trust and repeat visits.\n\nWHAT DID WE LEARN?\n\nLanguage accessibility is not a feature—it's a market segment. When you serve customers in their language, you're not being nice. You're capturing revenue you were leaving on the table.\n\nEmbedded menus are search-invisible. Native, SEO-optimized e-commerce built on platforms like WordPress compounds value across discoverability, UX, and brand. It stops being \"just a menu\" and becomes a real growth channel.\n\nDiverse markets reward operators who actually respect their diversity. First-mover advantage goes to brands willing to build for their actual customer base, not a generic one.\n\nReady to build multilingual e-commerce that ranks and converts? Lets Chat\n\nPecos-Valley\nPrevious\nDeploying Real-Time Digital Menus Across In-Store Screens\nNext\nDutchie Hub Deployment",
+    "title": "MULTILINGUAL NATIVE E-COMMERCE STRATEGY — Devin Pruitt",
+    "url": "https://devinpruitt.com/project-portfolio/multilingual-native-e-commerce-strategy-2c94k"
+  },
+  {
+    "headings": [
+      "Dutchie Hub Deployment",
+      "MULTILINGUAL NATIVE E-COMMERCE STRATEGY"
+    ],
+    "images": [
+      {
+        "alt": "2022-10-09_13-24-23_342.jpeg",
+        "src": null
+      },
+      {
+        "alt": "2023-01-25_17-46-00_660.jpeg",
+        "src": null
+      },
+      {
+        "alt": "2023-01-25_17-49-42_037.jpeg",
+        "src": null
+      },
+      {
+        "alt": "IMG_0780.JPG",
+        "src": null
+      },
+      {
+        "alt": "1730569277304.jpeg",
+        "src": null
+      },
+      {
+        "alt": "1730569296487.jpeg",
+        "src": null
+      },
+      {
+        "alt": "",
+        "src": null
+      }
+    ],
+    "links": [
+      {
+        "href": "/project-portfolio/category/Projects",
+        "text": "Projects"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "https://pecosvalleyproduction.com",
+        "text": "Pecos Valley Production"
+      },
+      {
+        "href": "https://dutchie.com",
+        "text": "Dutchie’s"
+      },
+      {
+        "href": "https://business.dutchie.com/dutchie-hub",
+        "text": "Full Stack payment platform"
+      },
+      {
+        "href": "/book-a-meeting-with-devin",
+        "text": "Lets Connect"
+      },
+      {
+        "href": null,
+        "text": "View fullsize"
+      },
+      {
+        "href": null,
+        "text": "View fullsize"
+      },
+      {
+        "href": null,
+        "text": "View fullsize"
+      },
+      {
+        "href": null,
+        "text": "View fullsize"
+      },
+      {
+        "href": null,
+        "text": "View fullsize"
+      },
+      {
+        "href": null,
+        "text": "View fullsize"
+      },
+      {
+        "href": "/project-portfolio/tag/Pecos-Valley",
+        "text": "Pecos-Valley"
+      },
+      {
+        "href": "/project-portfolio?author=68599d0cbdc0594128560441",
+        "text": "Devin Pruitt"
+      },
+      {
+        "href": "https://devinpruitt.com",
+        "text": "https://devinpruitt.com"
+      },
+      {
+        "href": "/project-portfolio/multilingual-native-e-commerce-strategy-2c94k",
+        "text": "Previous\n        Previous\n        \n        MULTILINGUAL NATIVE E-COMMERCE STRATEGY"
+      }
+    ],
+    "text": "DUTCHIE HUB DEPLOYMENT\nProjects\nTHE CHALLENGE\n\nPecos Valley Production was running payments like a collection of separate businesses. Multiple payment methods across dispensaries, no unified system, and every checkout forced staff into manual decision-making. Cash, card, ACH—each transaction required staff to choose, reconcile, and patch reports together later. That created human errors, transaction delays, and unreliable financials. We needed one synchronized payment infrastructure that reduced friction at checkout and fed accurate data back into the books.\n\nOUR APPROACH\n\nWe didn’t band‑aid the workflow. We rebuilt it.\n\nChose a purpose‑built solution: Partnered with Dutchie’s Implementation team to deploy their Full Stack payment platform—designed for cannabis retail\n\nSystem architecture: Embedded the payment flow directly into Dutchie POS so payment type selection became automatic. Checkout checks itself.\n\nHardware deployment: Rolled out 100+ advanced, uniformly configured terminals across all locations to eliminate device drift and configuration mismatch.\n\nReal‑time connectivity: Implemented seamless, persistent links between payment terminals, POS, and financial reporting so transactions and settlements flow automatically.\n\nStandardization: Locked in one operating model across all stores so every location behaves the same under the hood.\n\nTHE OUTCOME\n\nWe replaced a fragile, manual payment process with a single, reliable system that cut checkout friction and eliminated reconciliation guesswork.\n\nCheckout speed improved and human error dropped significantly because payment selection and processing were automated.\n\nFinancial reporting became accurate and timely thanks to real‑time data syncs.\n\nConsistent hardware and configuration reduced support overhead and unexpected downtime.\n\nEnterprise‑wide standardization simplified training and operations.\n\nBottom line: one integrated payment system, one way of running stores, measurable reductions in errors and reconciliation time. No half measures—real operational leverage that scales.\n\nFINAL RESULTS\n\nThis was one of Pecos Valley’s first fully synchronized payment setups. \n\nFaster checkout: eliminated manual payment-selection steps. Transactions moved through the system quicker.\n\nReduced errors: automated payment flow cut payment discrepancies significantly. What used to require manual reconciliation now reconciled itself.\n\nImproved accuracy: real-time financial reporting without manual-reconciliation delays. Leadership knew exactly where money was at any given moment.\n\nEnhanced sales performance: streamlined checkout removed friction from the customer experience. Customers didn’t wait. Staff didn’t struggle.\n\nOperational efficiency: staff no longer managed multiple payment workflows. The system just worked, so people could focus on selling, not troubleshooting.\n\nWHAT DID WE LEARN?\n\nIntegration isn’t optional at scale. With 100+ checkout points across multiple locations, every manual step compounds into operational drag. One extra click per transaction, multiplied across hundreds of transactions per day, per location, becomes real time lost and real money left on the table.\n\nPurpose-built solutions matter. Dutchie’s Full Stack was designed to live inside the cannabis-retail workflow. That’s the difference between a system you manage and a system that runs itself.\n\nWhen you remove friction from the customer experience, reduce human error, and speed up financial reporting—all at once—you’re not just implementing software. You’re changing how the business operates.\n\nLooking to modernize your payment infrastructure? Lets Connect\n\nView fullsize\nView fullsize\nView fullsize\nView fullsize\nView fullsize\nView fullsize\nPecos-Valley\nPrevious\nMULTILINGUAL NATIVE E-COMMERCE STRATEGY",
+    "title": "Dutchie Hub Deployment — Devin Pruitt",
+    "url": "https://devinpruitt.com/project-portfolio/dutchie-hub-pay-by-bank-deployment-jxmez"
+  },
+  {
+    "headings": [
+      "Systems Administrator | The EAST Initiative | Non-profit, Arkansas Public Schools",
+      "SUPPORTING 300+ LAB COMPUTERS FOR",
+      "STUDENT-LED LEARNING",
+      "MACHINE TECHNICIAN | BRANDING OUTLET"
+    ],
+    "images": [
+      {
+        "alt": "",
+        "src": "/assets/prairie-grove-high-school-east-class-room-db22f3365e.jpg"
+      },
+      {
+        "alt": "Two people sit at a table working on a laptop next to a tall delta-style 3D printer, while several other groups of people collaborate with computers and equipment in the background of a busy workshop or classroom setting.",
+        "src": "/assets/east-tech-view-devin-0bb5a654ae.jpg"
+      }
+    ],
+    "links": [
+      {
+        "href": "/work-experience/machine-technician-branding-outlet-ruidoso-6mt67",
+        "text": "Next\n        Next\n        \n        MACHINE TECHNICIAN | BRANDING OUTLET"
+      }
+    ],
+    "text": "SYSTEMS ADMINISTRATOR | THE EAST INITIATIVE | NON-PROFIT, ARKANSAS PUBLIC SCHOOLS\nSUPPORTING 300+ LAB COMPUTERS FOR \nSTUDENT-LED LEARNING\n\nSystems Administrator overseeing a 300+ computer lab supporting Windows 7, Windows 10, and macOS environments. Responsible for maintaining a stable, uniform, and high‑performance ecosystem where students could focus on building, testing, and shipping their projects without disruption. Designed processes to ensure that systems operated consistently across mixed operating systems and hardware generations, minimizing downtime while enabling rapid configuration changes when course requirements shifted.\n\nDiagnosed and repaired issues in Windows Server 2012 R2, including Active Directory replication failures, user authentication problems, and Group Policy inconsistencies that affected shared logins and drive mapping. Streamlined domain management by organizing user and machine objects into logical OUs and developing scripts to automate profile cleanup and permissions resets. Deployed software remotely through centralized management tools, ensuring that every workstation received the correct drivers, updates, and licensed applications without manual intervention. Established version control standards for instructional software, reducing conflicts between new and legacy programs used in different courses.\n\nImplemented network monitoring workflows to detect latency spikes, disk errors, or memory overuse long before they caused performance degradation. Logged and analyzed these metrics weekly to identify hardware nearing end‑of‑life and prioritize replacements within budget. Coordinated with faculty to schedule maintenance windows that avoided class disruptions, and provided same‑day turnaround on most system outages.\n\nProduced thorough, student‑friendly Standard Operating Procedures (SOPs) covering lab setup, login processes, and data backup best practices. These SOPs went beyond technical steps by offering context, screenshots, and troubleshooting flowcharts, enabling users with minimal IT background to solve common issues independently. Adoption among students and teaching assistants significantly reduced repeat help desk requests and streamlined onboarding for new cohorts.\n\nDeveloped a custom Android application to push real‑time RSS feeds—covering announcements, lunch menus, weather updates, and emergency alerts—to displays across the network. Managed early Google Cast integrations that allowed teachers and students to broadcast live presentations, updates, or media from any authorized device. This system became an early model for digital signage within the broader district, combining automation with accessibility and providing a reliable internal communication tool that adapted to daily campus needs.\n\nOverall, maintained a complex, cross‑platform computing environment that supported continuous learning, hands‑on experimentation, and secure system operation—balancing performance, reliability, and user empowerment at every level.\n\nNext\nMACHINE TECHNICIAN | BRANDING OUTLET",
+    "title": "Systems Administrator | The EAST Initiative | Non-profit, Arkansas Public Schools — Devin Pruitt",
+    "url": "https://devinpruitt.com/work-experience/systems-administrator-the-east-initiative-dnr5w"
+  },
+  {
+    "headings": [
+      "MACHINE TECHNICIAN | BRANDING OUTLET",
+      "KEPT EMBROIDERY PRODUCTION MOVING BY FIXING MACHINES BEFORE THEY BROKE DOWN",
+      "Systems Administrator | The EAST Initiative | Non-profit, Arkansas Public Schools",
+      "PECOS VALLEY PRODUCTION | 5 YEARS IN THE MAKING"
+    ],
+    "images": [
+      {
+        "alt": "",
+        "src": "/assets/new-mexico-land-scape-2020-accc20eee1.jpg"
+      },
+      {
+        "alt": "",
+        "src": "/assets/branding-outlet-lobby-295722ae00.png"
+      },
+      {
+        "alt": "",
+        "src": "/assets/cannabis-embroidery-work-branding-outlet-806a902872.jpg"
+      },
+      {
+        "alt": "",
+        "src": "/assets/branding-outlet-owners-4b92a8f932.webp"
+      }
+    ],
+    "links": [
+      {
+        "href": "/work-experience/systems-administrator-the-east-initiative-dnr5w",
+        "text": "Previous\n        Previous\n        \n        Systems Administrator | The EAST Initiative | Non-profit, Arkansas Public Schools"
+      },
+      {
+        "href": "/work-experience/pecos-valley-production-awmdg",
+        "text": "Next\n        Next\n        \n        PECOS VALLEY PRODUCTION | 5 YEARS IN THE MAKING"
+      }
+    ],
+    "text": "MACHINE TECHNICIAN | BRANDING OUTLET\nKEPT EMBROIDERY PRODUCTION MOVING BY FIXING MACHINES BEFORE THEY BROKE DOWN\n\nOperated and maintained embroidery machines, troubleshot mechanical issues on the fly, and kept production running smoothly. Set up machines for production runs, loaded designs, monitored output quality, and managed inventory on parts and supplies.\n\nWorked cross-functionally with other departments to keep the production pipeline smooth—when a machine went down, it affected everyone. Strong attention to detail meant catching quality issues before they shipped and knowing different embroidery techniques across various fabrics and materials.\n\nPrevious\nSystems Administrator | The EAST Initiative | Non-profit, Arkansas Public Schools\nNext\nPECOS VALLEY PRODUCTION | 5 YEARS IN THE MAKING",
+    "title": "MACHINE TECHNICIAN | BRANDING OUTLET — Devin Pruitt",
+    "url": "https://devinpruitt.com/work-experience/machine-technician-branding-outlet-ruidoso-6mt67"
+  },
+  {
+    "headings": [
+      "PECOS VALLEY PRODUCTION",
+      "PROGRESSIVE GROWTH: FROM PRODUCT SPECIALIST TO MARKETING DIRECTOR",
+      "MACHINE TECHNICIAN | BRANDING OUTLET"
+    ],
+    "images": [
+      {
+        "alt": "",
+        "src": "/assets/pecos-valley-hat-on-road-e360a2c943.jpg"
+      },
+      {
+        "alt": "",
+        "src": "/assets/view-of-pecos-valley-ruidoso-42a2ba4559.png"
+      },
+      {
+        "alt": "",
+        "src": "/assets/naomi-and-devin-at-xmas-party-2021-a1b296d15c.jpg"
+      },
+      {
+        "alt": "",
+        "src": "/assets/ruidooso-lobby-pecos-valley-029ca49dab.jpg"
+      },
+      {
+        "alt": "",
+        "src": "/assets/pecos-fridge-bhang-bars-65a57dd484.jpg"
+      },
+      {
+        "alt": "",
+        "src": "/assets/biotrack-checkout-screen-f857db293c.jpg"
+      },
+      {
+        "alt": "",
+        "src": "/assets/devin-with-new-cat-01749c0e41.jpg"
+      },
+      {
+        "alt": "",
+        "src": "/assets/pecos-pre-rolls-label-2022-73442994b6.jpg"
+      },
+      {
+        "alt": "",
+        "src": "/assets/e-commerce-images-by-devin-and-bloom-a244153eba.jpg"
+      },
+      {
+        "alt": "",
+        "src": "/assets/bucket-of-cannabis-d23e9ea437.jpg"
+      },
+      {
+        "alt": "",
+        "src": "/assets/devin-helping-at-ruidoso-as-ecom-manager-27c9814247.jpg"
+      },
+      {
+        "alt": "",
+        "src": "/assets/devin-at-grow-cd95978d9c.jpg"
+      },
+      {
+        "alt": "",
+        "src": "/assets/alameda-staff-pecos-2024-de64a4e2df.jpg"
+      },
+      {
+        "alt": "",
+        "src": "/assets/pecos-valley-grow-36ab94d3fa.jpg"
+      },
+      {
+        "alt": "",
+        "src": "/assets/road-show-team-pecos-bab7db5a1b.jpg"
+      }
+    ],
+    "links": [
+      {
+        "href": "/work-experience/machine-technician-branding-outlet-ruidoso-6mt67",
+        "text": "Previous\n        Previous\n        \n        MACHINE TECHNICIAN | BRANDING OUTLET"
+      }
+    ],
+    "text": "PECOS VALLEY PRODUCTION\n\nJune 2020 – Present | 5 years 5 months | New Mexico\n\nPROGRESSIVE GROWTH: FROM PRODUCT SPECIALIST TO MARKETING DIRECTOR\n\nI started on the floor as a Product Specialist, understood cannabis retail from the customer side, then moved into operations (Assistant Manager), then into the infrastructure that actually makes retail work while training teams on systems (E-commerce & IT)  and now I'm leading the entire marketing vision!!\n\nThe journey matters because I'm not a marketer who learned cannabis. I'm someone who built systems, managed operations, and understands the entire business from the ground up.\n\nPRODUCT SPECIALIST \n\n(Aug 2020 – Apr 2021)\n\nStarted here. Deep product knowledge, customer education, understanding what drives purchasing decisions and customer trust.\n\nASSISTANT MANAGER \n\n(Apr 2021 – Feb 2022) \n\nMoved from floor to operations. Streamlined store efficiency by 10%. Started seeing the operational side of retail—inventory, staff, process bottlenecks.\n\nE-COMMERCE MANAGER & IT IMPLEMENTATION SUPPORT \n\n(Apr 2021 – Jun 2025) \n\nLed the digital transformation. Increased organic traffic 28%, boosted online sales 15%. Migrated 20 locations to unified POS (26% faster checkouts). Implemented payment solutions across the entire operation. This is where I learned that technology isn't separate from the business—it IS the business.\n\nMARKETING DIRECTOR \n\n(Feb 2025 - Present)\n\nNow leading the full marketing vision. But I'm not starting from scratch—I have hands-on understanding of e-commerce, POS, payments, operations, and what makes the customer experience actually work.\n\nPrevious\nMACHINE TECHNICIAN | BRANDING OUTLET",
+    "title": "PECOS VALLEY PRODUCTION | 5 YEARS IN THE MAKING — Devin Pruitt",
+    "url": "https://devinpruitt.com/work-experience/pecos-valley-production-awmdg"
+  }
+]
