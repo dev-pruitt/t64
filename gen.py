@@ -8,7 +8,7 @@ import json, os, re, shutil, datetime
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
-OUT = os.path.join(ROOT, "site")
+OUT = os.path.join(ROOT, "docs")
 
 SITE_URL = "https://t64.org"
 
