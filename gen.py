@@ -267,6 +267,13 @@ def render_project_grid(root, limit=None, variant="default"):
     return f'<div class="{cls}">' + "\n".join(out) + "</div>"
 
 
+# --- rewrite absolute asset urls in the stylesheet to document-relative (works at t64.org and under /t64/)
+_css_path = os.path.join(OUT, "styles.css")
+if os.path.exists(_css_path):
+    _css = open(_css_path).read()
+    _css = _css.replace("url(/fonts/", "url(fonts/").replace("url('/fonts/", "url('fonts/")
+    open(_css_path, "w").write(_css)
+
 # ---------------------------------------------------------------- sanity: every asset exists
 
 referenced = set(re.findall(r"/assets/[A-Za-z0-9_.\-]+", json.dumps([home, pages, details])))
