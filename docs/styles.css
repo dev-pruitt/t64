@@ -109,9 +109,13 @@
   .footer-links a { display: inline-block; }
 }
 
-/* --- heading leading: multi-line display headings used line-height 1.0 / 0.92
-   and collided once they wrapped (about-me, certificates, detail CTA, résumé gate). */
-.prose-body h2 { line-height: 1.08; }
-.detail-cta h2 { line-height: 1.02; }
-.resume-gate h1 { line-height: 1.02; }
-.page-hero h1 { line-height: 1.06; }
+/* --- heading leading: Boldonse's ink is ~1.9em tall, so the export's
+   line-height 1.0 / 0.92 made wrapped headings collide. 1.45 clears the ink. */
+.prose-body h2 { line-height: 1.45; }
+.detail-cta h2 { line-height: 1.15; }
+.resume-gate h1 { line-height: 1.15; }
+.page-hero h1 { line-height: 1.2; }
+.about-lead strong { line-height: 1.4; }
+.footer-person h2, .footer-brand { line-height: 1.35; }
+.cert-page > h1 { line-height: 1.4; }
+.work-page > h1 { line-height: 1.3; }
