@@ -19,17 +19,14 @@ git add -A && git commit -m "…" && git push
 GitHub Pages: branch `main`, folder `/docs`.
 Preview: https://dev-pruitt.github.io/t64/
 
-## DNS cutover (pending)
+## DNS / hosting (live)
 
-t64.org has no A/CNAME record right now (Cloudflare zone `t64.org`, NS margaret/koa).
-When ready:
-
-1. Restore `docs/CNAME` (contains `t64.org`) and push.
-2. Set the Pages custom domain (repo Settings → Pages → custom domain `t64.org`).
-3. In Cloudflare DNS for t64.org add:
-   - `A  @  185.199.108.153` / `.109.153` / `.110.153` / `.111.153`
-   - `CNAME  www  dev-pruitt.github.io`
-4. Wait for the certificate, verify `https://t64.org` and `https://www.t64.org`.
+- GitHub Pages: branch `main`, folder `/docs`, custom domain `t64.org`, HTTPS enforced.
+- Cloudflare DNS (zone `t64.org`): `A @` → 185.199.108-111.153 (4 records, DNS only),
+  `CNAME www` → `dev-pruitt.github.io` (DNS only). `www` 301s to the apex.
+- Zone setting: Always Use HTTPS = on.
+- Credentials: global key `~/.cloudflare-token` + `X-Auth-Email: cloudflare.conflict127@aleeas.com`
+  (see `~/.agents/skills/cloudflare-api-access/SKILL.md`).
 
 ## Projects hub
 
