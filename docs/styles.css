@@ -108,3 +108,10 @@
   .footer-person a, .footer-links a { padding-block: .25rem; }
   .footer-links a { display: inline-block; }
 }
+
+/* --- heading leading: multi-line display headings used line-height 1.0 / 0.92
+   and collided once they wrapped (about-me, certificates, detail CTA, résumé gate). */
+.prose-body h2 { line-height: 1.08; }
+.detail-cta h2 { line-height: 1.02; }
+.resume-gate h1 { line-height: 1.02; }
+.page-hero h1 { line-height: 1.06; }

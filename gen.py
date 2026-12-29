@@ -315,7 +315,7 @@ home_body = f"""{header('')}
     <div class="home-hero-grid">
       <div class="portrait-wrap"><img src="{portrait['src']}" alt="{esc(portrait['alt'])}" /></div>
       <div class="home-copy">
-        <h1><span>I help build technology</span><span>infrastructures.</span></h1>
+        <h1><span>I help build technology</span> <span>infrastructures.</span></h1>
         <h2>By humans, <span>for humans.</span></h2>
         <p><strong>I don&apos;t do things halfway.</strong> When I take on a project — whether it&apos;s 22-location software migration, payment system integration, or scaling operations across multiple locations — I&apos;m all in. I care about the building, the planning, and the successful execution.</p>
         <p><strong>I work best with teams that are committed to the same goal.</strong> When everyone&apos;s focused and aligned, that&apos;s when the real work happens. No excuses, no settling for &quot;good enough.&quot; I approach every implementation with structure, strategic thinking, and a commitment to actually shipping results that matter.</p>
