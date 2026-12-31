@@ -15,6 +15,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="motion.css" />
 
 <link rel="stylesheet" href="glass/glass.css" />
 <script type="module" src="glass/glass.js"></script>
@@ -24,6 +25,7 @@
 <main>
   <section class="home-hero" style="background-image:url('assets/20140228-trade-151-0046-1-456c1f7d94.jpg')">
     <div class="home-wash"></div>
+    <div id="hero-particles" aria-hidden="true"></div>
     <div class="home-hero-grid">
       <div class="portrait-wrap"><img src="assets/devin-pruitt-home-profile-image-92a14cd3c0.webp" alt="A man in a casual setting wearing a navy 'Feed &amp; Folly' baseball cap and a tan striped t-shirt, posing indoors with his hand to his face in a thoughtful gesture. Modern wooden furniture and large windows with greenery visible in the background." /></div>
       <div class="home-copy">
@@ -41,6 +43,15 @@
       </div>
     </div>
   </section>
+
+  <div class="home-ticker" aria-hidden="true">
+    <div class="tick">
+      <div class="tick-track" id="tick-track">
+        <span>22 locations migrated</span><span>200+ people coordinated</span><span>Payments</span><span>POS</span><span>E-commerce</span><span>Digital menus</span><span>Music strategy</span><span>Call centers</span><span>Vendor migrations</span><span>Uptime</span><span>Albuquerque, New Mexico</span><span>Systems that work</span>
+        <span>22 locations migrated</span><span>200+ people coordinated</span><span>Payments</span><span>POS</span><span>E-commerce</span><span>Digital menus</span><span>Music strategy</span><span>Call centers</span><span>Vendor migrations</span><span>Uptime</span><span>Albuquerque, New Mexico</span><span>Systems that work</span>
+      </div>
+    </div>
+  </div>
 
   <section class="projects-section home-projects">
     <div class="home-section-divider" aria-hidden="true">
@@ -104,5 +115,9 @@ Cal("init","30min",{origin:"https://app.cal.com"});
 (function wait(){if(window.Cal&&window.Cal.ns&&window.Cal.ns["30min"]){Cal.ns["30min"]("inline",{elementOrSelector:"#my-cal-inline-30min",config:{layout:"month_view"},calLink:"devinpruitt/30min"});Cal.ns["30min"]("ui",{hideEventTypeDetails:false,layout:"month_view"})}else{setTimeout(wait,50)}})();
 </script>
 
+<script src="vendor/particles.min.js" defer></script>
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="motion.js" defer></script>
 </body>
 </html>

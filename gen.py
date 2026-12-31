@@ -197,10 +197,15 @@ def page(title, description, body, root, canonical, extra_head="", body_class=""
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml" />
 <link rel="stylesheet" href="{root}styles.css" />
+<link rel="stylesheet" href="{root}motion.css" />
 {extra_head}{glass}
 </head>
 <body{(' class="' + body_class + '"') if body_class else ''}>
 {body}
+<script src="{root}vendor/particles.min.js" defer></script>
+<script src="{root}vendor/gsap.min.js" defer></script>
+<script src="{root}vendor/ScrollTrigger.min.js" defer></script>
+<script src="{root}motion.js" defer></script>
 </body>
 </html>
 """
@@ -312,6 +317,7 @@ home_body = f"""{header('')}
 <main>
   <section class="home-hero" style="background-image:url('{home_hero_bg}')">
     <div class="home-wash"></div>
+    <div id="hero-particles" aria-hidden="true"></div>
     <div class="home-hero-grid">
       <div class="portrait-wrap"><img src="{portrait['src']}" alt="{esc(portrait['alt'])}" /></div>
       <div class="home-copy">
@@ -329,6 +335,15 @@ home_body = f"""{header('')}
       </div>
     </div>
   </section>
+
+  <div class="home-ticker" aria-hidden="true">
+    <div class="tick">
+      <div class="tick-track" id="tick-track">
+        <span>22 locations migrated</span><span>200+ people coordinated</span><span>Payments</span><span>POS</span><span>E-commerce</span><span>Digital menus</span><span>Music strategy</span><span>Call centers</span><span>Vendor migrations</span><span>Uptime</span><span>Albuquerque, New Mexico</span><span>Systems that work</span>
+        <span>22 locations migrated</span><span>200+ people coordinated</span><span>Payments</span><span>POS</span><span>E-commerce</span><span>Digital menus</span><span>Music strategy</span><span>Call centers</span><span>Vendor migrations</span><span>Uptime</span><span>Albuquerque, New Mexico</span><span>Systems that work</span>
+      </div>
+    </div>
+  </div>
 
   <section class="projects-section home-projects">
     <div class="home-section-divider" aria-hidden="true">

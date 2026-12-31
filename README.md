@@ -27,6 +27,21 @@ The CTA buttons (home hero row + every `a.glass-cta`: project detail, résumé g
 - No-JS / pre-mount: the same orange pills are styled in `glass.css` under `html:not(.glass-ready)`.
 - `docs/glass/` is built output — never edit by hand; change `glass/src/` and rebuild.
 
+## Motion layer (ported from rideshare.t64.org)
+
+- `docs/motion.css` + `docs/motion.js` — the decoration/motion system, loaded by every
+  page after `styles.css`.
+- `docs/vendor/` — particles.js, GSAP and ScrollTrigger, vendored verbatim (no CDN).
+  Same three files as the rideshare repo; refresh by re-copying from it.
+- What it does: hero particle field (`#hero-particles`, a plain `<div>` — particlesJS
+  appends its own canvas inside it), hero copy/portrait drift, scroll-linked ride on
+  `.project-card` and gallery figures, `.rv` reveals, the `.home-ticker` marquee, the
+  Hover.css-style shine on project images, and lift/settle on the glass CTAs.
+- Guarded: nothing runs without `window.gsap`, and all of it is off under
+  `prefers-reduced-motion`. No element is hidden in CSS — GSAP's `.from()` sets the
+  start state, so a failed load or a no-JS crawler still sees the whole page.
+- `.rv` is opt-in: add the class to any block in `gen.py` you want to rise in.
+
 ## Deploy
 
 GitHub Pages: branch `main`, folder `/docs`.

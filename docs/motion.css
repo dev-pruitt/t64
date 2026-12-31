@@ -1,0 +1,95 @@
+/* ------------------------------------------------------------------
+   Motion + decoration layer (ported from the rideshare.t64.org site)
+   Linked from every generated page after styles.css.
+
+   Rules of the house, same as rideshare:
+     - every effect is decoration and is switched OFF under
+       prefers-reduced-motion
+     - nothing is hidden in CSS: GSAP's .from() sets the start state, so a
+       failed script load or a no-JS crawler still sees the whole page
+   ------------------------------------------------------------------ */
+
+/* 1 — hero particle field. particles.js appends its own <canvas> inside
+   this element, so it must stay a plain <div> (a <canvas> target measures
+   0x0 and draws nothing). */
+#hero-particles {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: .5;
+}
+#hero-particles canvas { display: block; width: 100% !important; height: 100% !important; }
+
+/* the hero grid already sits at z-index 1 above the field */
+
+/* 2 — the ticker band: a slow marquee of what is on this site, under the
+   hero. Pure CSS loop, duplicated track so -50% wraps seamlessly. */
+.home-ticker {
+  /* the 90px bottom pad is clearance for the divider wave that the projects
+     section pulls up over this band (it sits at top:-77px) */
+  border-top: 1px solid var(--ink-10, rgba(17, 17, 15, .12));
+  padding: 16px 0 96px;
+  overflow: hidden;
+  background: #fff;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+.home-ticker .tick { overflow: hidden; white-space: nowrap; }
+.home-ticker .tick-track {
+  display: inline-flex;
+  gap: 44px;
+  padding-right: 44px;
+  will-change: transform;
+}
+.home-ticker .tick-track span {
+  font-family: Epilogue, Arial, sans-serif;
+  font-size: 13.5px;
+  letter-spacing: .02em;
+  color: var(--ink);
+  opacity: .7;
+  white-space: nowrap;
+}
+.home-ticker .tick-track span::after { content: " ·"; color: var(--orange); margin-left: 44px; }
+
+/* 3 — Hover.css-style shine sweep across the project image on hover.
+   Borrowed effect, not the 95 KB stylesheet. */
+.project-card-home .project-image,
+.project-card .project-image { position: relative; }
+.project-card-home .project-image::after,
+.project-card .project-image::after {
+  content: "";
+  position: absolute;
+  top: 0; left: -120%;
+  width: 60%; height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .45), transparent);
+  transform: skewX(-18deg);
+  transition: left .55s ease;
+  pointer-events: none;
+  z-index: 2;
+}
+.project-card-home > a:hover .project-image::after,
+.project-card > a:hover .project-image::after { left: 130%; }
+
+/* 4 — lift on hover, settle on press. */
+.glass-host { transition: transform .18s ease; }
+.glass-host:hover { transform: translateY(-1px); }
+.glass-host:active { transform: translateY(0); }
+
+.hub-card { transition: transform .25s ease; }
+.hub-card:hover { transform: translateY(-3px); }
+
+/* 5 — the divider wave sits flush on the white section; give it a little
+   life when its section scrolls in (GSAP drives the transform). */
+.home-section-divider { will-change: transform; }
+
+@media (prefers-reduced-motion: reduce) {
+  #hero-particles { display: none; }
+  .home-ticker { display: none; }
+  .project-card-home .project-image::after,
+  .project-card .project-image::after { display: none; }
+  .glass-host, .hub-card { transition: none; }
+  .glass-host:hover, .hub-card:hover { transform: none; }
+}
